@@ -1,11 +1,31 @@
 {
-  "updated": "2026-11-28T08:12:26.669528+00:00",
+  "updated": "2026-11-29T07:46:44.934139+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Dozens killed in government airstrikes in Myanmar",
+          "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
+          "date": "Sun, 29 Nov 2026 04:30:00 +0000"
+        },
+        {
+          "title": "The Happy Pod: Why birdwatching is good for the brain",
+          "link": "http://www.bbc.co.uk/programmes/p0pq8mwm",
+          "date": "Sat, 28 Nov 2026 12:00:00 +0000"
+        },
+        {
+          "title": "US asks Mexicans to contact cartel tip line",
+          "link": "http://www.bbc.co.uk/programmes/p0pqbs0c",
+          "date": "Sat, 28 Nov 2026 04:16:00 +0000"
+        },
+        {
+          "title": "Can Pedro Sanchez hold on to Spain?",
+          "link": "http://www.bbc.co.uk/programmes/p0pq8vbc",
+          "date": "Fri, 27 Nov 2026 16:13:00 +0000"
+        },
         {
           "title": "President Zelensky voices his frustration with the US",
           "link": "http://www.bbc.co.uk/programmes/p0pq5lhm",
@@ -25,29 +45,9 @@
           "title": "US announces new tariffs on China and other countries",
           "link": "http://www.bbc.co.uk/programmes/p0ppwqrn",
           "date": "Wed, 25 Nov 2026 16:47:00 +0000"
-        },
-        {
-          "title": "Huawei has been found guilty of bank fraud in the US",
-          "link": "http://www.bbc.co.uk/programmes/p0pprc4x",
-          "date": "Wed, 25 Nov 2026 06:05:00 +0000"
-        },
-        {
-          "title": "Is Jensen Huang's reinstatement good news for China?",
-          "link": "http://www.bbc.co.uk/programmes/p0ppp111",
-          "date": "Tue, 24 Nov 2026 16:47:00 +0000"
-        },
-        {
-          "title": "Stock markets jump after Nvidia boss reinstated",
-          "link": "http://www.bbc.co.uk/programmes/p0ppkqn5",
-          "date": "Tue, 24 Nov 2026 05:48:00 +0000"
-        },
-        {
-          "title": "Jensen Huang reinstated as Nvidia CEO",
-          "link": "http://www.bbc.co.uk/programmes/p0pphgd5",
-          "date": "Mon, 23 Nov 2026 16:08:00 +0000"
         }
       ],
-      "fetched_at": "2026-11-27T08:53:11.809786+00:00"
+      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,33 @@
           "date": "Wed, 11 Nov 2026 14:51:00 -0000"
         }
       ],
-      "fetched_at": "2026-11-28T08:12:26.669528+00:00"
+      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Why Spain's upcoming election matters to the world",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+          "date": "Sat, 28 Nov 2026 17:31:17 -0500"
+        },
+        {
+          "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+          "date": "Sat, 28 Nov 2026 17:24:42 -0500"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "date": "Sat, 28 Nov 2026 06:32:37 -0500"
+        },
+        {
+          "title": "Sudan's lost generation: War is stealing the childhood of millions",
+          "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+          "date": "Fri, 27 Nov 2026 17:54:53 -0500"
+        },
         {
           "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
           "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
@@ -121,29 +141,9 @@
           "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
           "link": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
           "date": "Thu, 26 Nov 2026 08:47:09 -0500"
-        },
-        {
-          "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-          "link": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-          "date": "Thu, 26 Nov 2026 08:31:28 -0500"
-        },
-        {
-          "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
-          "link": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
-          "date": "Thu, 26 Nov 2026 07:24:29 -0500"
-        },
-        {
-          "title": "How American Thanksgiving took root — and evolved — in Liberia",
-          "link": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
-          "date": "Wed, 25 Nov 2026 09:14:34 -0500"
-        },
-        {
-          "title": "Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.",
-          "link": "https://www.npr.org/2026/11/25/g-s1-155493/up-first-newsletter-iowa-detonation-kilmar-abrego-garcia-nvidia-jensen-huang",
-          "date": "Wed, 25 Nov 2026 07:18:09 -0500"
         }
       ],
-      "fetched_at": "2026-11-28T08:12:26.669528+00:00"
+      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,22 +176,22 @@
           "date": "Wed, 25 Nov 2026 11:28:05 GMT"
         },
         {
-          "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-          "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-          "date": "Fri, 27 Nov 2026 21:24:10 GMT"
+          "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+          "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+          "date": "Sat, 28 Nov 2026 21:47:53 GMT"
         },
         {
-          "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-          "link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-          "date": "Fri, 27 Nov 2026 16:13:07 GMT"
+          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "date": "Sat, 28 Nov 2026 18:44:41 GMT"
         },
         {
-          "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
-          "link": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-          "date": "Wed, 25 Nov 2026 20:20:23 GMT"
+          "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+          "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+          "date": "Sat, 28 Nov 2026 16:00:44 GMT"
         }
       ],
-      "fetched_at": "2026-11-28T08:12:26.669528+00:00"
+      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
     }
   ]
 }
