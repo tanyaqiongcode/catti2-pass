@@ -1,11 +1,21 @@
 {
-  "updated": "2026-11-29T07:46:44.934139+00:00",
+  "updated": "2026-11-30T08:47:34.309281+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Spain's right-wing parties claim election victory",
+          "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
+          "date": "Mon, 30 Nov 2026 05:26:00 +0000"
+        },
+        {
+          "title": "The Global Story: How to prove a genocide",
+          "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
+          "date": "Sun, 29 Nov 2026 20:00:00 +0000"
+        },
         {
           "title": "Dozens killed in government airstrikes in Myanmar",
           "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
@@ -35,19 +45,9 @@
           "title": "Net migration to UK at lowest level since 1997",
           "link": "http://www.bbc.co.uk/programmes/p0pq2ymt",
           "date": "Thu, 26 Nov 2026 16:09:00 +0000"
-        },
-        {
-          "title": "Trump approves Elon Musk's plan for data centres in space",
-          "link": "http://www.bbc.co.uk/programmes/p0ppz1kd",
-          "date": "Thu, 26 Nov 2026 05:34:00 +0000"
-        },
-        {
-          "title": "US announces new tariffs on China and other countries",
-          "link": "http://www.bbc.co.uk/programmes/p0ppwqrn",
-          "date": "Wed, 25 Nov 2026 16:47:00 +0000"
         }
       ],
-      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
+      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Wed, 11 Nov 2026 14:51:00 -0000"
         }
       ],
-      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
+      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
     },
     {
       "id": "npr-world",
@@ -103,53 +103,58 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "date": "Mon, 30 Nov 2026 03:40:34 -0500"
+        },
+        {
+          "title": "Spain's conservative party wins, but will need far-right to govern",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+          "date": "Sun, 29 Nov 2026 17:23:49 -0500"
+        },
+        {
+          "title": "Communities say race for Congo's cobalt is poisoning their lives",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+          "date": "Sun, 29 Nov 2026 17:20:49 -0500"
+        },
+        {
+          "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+          "date": "Sun, 29 Nov 2026 17:20:43 -0500"
+        },
+        {
+          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+          "date": "Sun, 29 Nov 2026 06:46:08 -0500"
+        },
+        {
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "date": "Sun, 29 Nov 2026 06:29:44 -0500"
+        },
+        {
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "date": "Sun, 29 Nov 2026 04:38:16 -0500"
+        },
+        {
           "title": "Why Spain's upcoming election matters to the world",
           "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
           "date": "Sat, 28 Nov 2026 17:31:17 -0500"
-        },
-        {
-          "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-          "date": "Sat, 28 Nov 2026 17:24:42 -0500"
-        },
-        {
-          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-          "date": "Sat, 28 Nov 2026 06:32:37 -0500"
-        },
-        {
-          "title": "Sudan's lost generation: War is stealing the childhood of millions",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-          "date": "Fri, 27 Nov 2026 17:54:53 -0500"
-        },
-        {
-          "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-          "date": "Fri, 27 Nov 2026 06:49:50 -0500"
-        },
-        {
-          "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-          "date": "Fri, 27 Nov 2026 04:46:13 -0500"
-        },
-        {
-          "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-          "link": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-          "date": "Fri, 27 Nov 2026 01:12:45 -0500"
-        },
-        {
-          "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-          "link": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-          "date": "Thu, 26 Nov 2026 08:47:09 -0500"
         }
       ],
-      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
+      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+          "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+          "date": "Mon, 30 Nov 2026 05:00:30 GMT"
+        },
         {
           "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
           "link": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
@@ -171,9 +176,9 @@
           "date": "Wed, 25 Nov 2026 14:03:18 GMT"
         },
         {
-          "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-          "link": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-          "date": "Wed, 25 Nov 2026 11:28:05 GMT"
+          "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+          "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+          "date": "Sun, 29 Nov 2026 15:00:12 GMT"
         },
         {
           "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
@@ -184,14 +189,9 @@
           "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
           "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
           "date": "Sat, 28 Nov 2026 18:44:41 GMT"
-        },
-        {
-          "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-          "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-          "date": "Sat, 28 Nov 2026 16:00:44 GMT"
         }
       ],
-      "fetched_at": "2026-11-29T07:46:44.934139+00:00"
+      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
     }
   ]
 }
