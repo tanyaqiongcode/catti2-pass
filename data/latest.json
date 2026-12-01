@@ -1,11 +1,21 @@
 {
-  "updated": "2026-11-30T08:47:34.309281+00:00",
+  "updated": "2026-12-01T16:21:47.127121+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US judge halts firing squad execution of army killer",
+          "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
+          "date": "Tue, 01 Dec 2026 05:25:00 +0000"
+        },
+        {
+          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
+          "link": "http://www.bbc.co.uk/programmes/p0pqnv8k",
+          "date": "Mon, 30 Nov 2026 16:37:00 +0000"
+        },
         {
           "title": "Spain's right-wing parties claim election victory",
           "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
@@ -35,25 +45,20 @@
           "title": "Can Pedro Sanchez hold on to Spain?",
           "link": "http://www.bbc.co.uk/programmes/p0pq8vbc",
           "date": "Fri, 27 Nov 2026 16:13:00 +0000"
-        },
-        {
-          "title": "President Zelensky voices his frustration with the US",
-          "link": "http://www.bbc.co.uk/programmes/p0pq5lhm",
-          "date": "Fri, 27 Nov 2026 05:20:00 +0000"
-        },
-        {
-          "title": "Net migration to UK at lowest level since 1997",
-          "link": "http://www.bbc.co.uk/programmes/p0pq2ymt",
-          "date": "Thu, 26 Nov 2026 16:09:00 +0000"
         }
       ],
-      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
+      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
+          "link": "",
+          "date": "Mon, 30 Nov 2026 18:03:00 -0000"
+        },
         {
           "title": "26 Years Later: The US Loses Its Measles-Free Status",
           "link": "",
@@ -88,14 +93,9 @@
           "title": "US Traffic Fatalities Reach Their Lowest Point in More Than a Decade",
           "link": "",
           "date": "Thu, 12 Nov 2026 14:10:00 -0000"
-        },
-        {
-          "title": "Why a History-Making Ocean Liner Is Being Sunk on Purpose",
-          "link": "",
-          "date": "Wed, 11 Nov 2026 14:51:00 -0000"
         }
       ],
-      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
+      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-          "date": "Mon, 30 Nov 2026 03:40:34 -0500"
+          "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+          "date": "Tue, 01 Dec 2026 07:12:59 -0500"
         },
         {
-          "title": "Spain's conservative party wins, but will need far-right to govern",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
-          "date": "Sun, 29 Nov 2026 17:23:49 -0500"
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "date": "Tue, 01 Dec 2026 05:38:36 -0500"
         },
         {
-          "title": "Communities say race for Congo's cobalt is poisoning their lives",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-          "date": "Sun, 29 Nov 2026 17:20:49 -0500"
+          "title": "Ukrainians adapt to Russian attacks on railway system",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+          "date": "Tue, 01 Dec 2026 04:45:02 -0500"
         },
         {
-          "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
-          "date": "Sun, 29 Nov 2026 17:20:43 -0500"
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "date": "Tue, 01 Dec 2026 01:21:51 -0500"
         },
         {
-          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-          "date": "Sun, 29 Nov 2026 06:46:08 -0500"
+          "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "date": "Mon, 30 Nov 2026 20:47:24 -0500"
         },
         {
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "date": "Sun, 29 Nov 2026 06:29:44 -0500"
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "date": "Mon, 30 Nov 2026 15:46:16 -0500"
         },
         {
-          "title": "Spaniards vote in contentious election that could see far-right gains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-          "date": "Sun, 29 Nov 2026 04:38:16 -0500"
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+          "date": "Mon, 30 Nov 2026 10:52:50 -0500"
         },
         {
-          "title": "Why Spain's upcoming election matters to the world",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-          "date": "Sat, 28 Nov 2026 17:31:17 -0500"
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+          "date": "Mon, 30 Nov 2026 07:20:11 -0500"
         }
       ],
-      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
+      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,22 +176,22 @@
           "date": "Wed, 25 Nov 2026 14:03:18 GMT"
         },
         {
-          "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-          "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
-          "date": "Sun, 29 Nov 2026 15:00:12 GMT"
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "date": "Tue, 01 Dec 2026 03:19:08 GMT"
         },
         {
-          "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-          "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-          "date": "Sat, 28 Nov 2026 21:47:53 GMT"
+          "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+          "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+          "date": "Mon, 30 Nov 2026 19:51:44 GMT"
         },
         {
-          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-          "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-          "date": "Sat, 28 Nov 2026 18:44:41 GMT"
+          "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+          "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+          "date": "Mon, 30 Nov 2026 18:21:19 GMT"
         }
       ],
-      "fetched_at": "2026-11-30T08:47:34.309281+00:00"
+      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
     }
   ]
 }
