@@ -1,11 +1,26 @@
 {
-  "updated": "2026-12-01T16:21:47.127121+00:00",
+  "updated": "2026-12-02T21:48:52.623332+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US concerned Ukraine war threat is growing",
+          "link": "http://www.bbc.co.uk/programmes/p0pr215s",
+          "date": "Wed, 02 Dec 2026 14:35:00 +0000"
+        },
+        {
+          "title": "British screen legend Michael Caine dies aged 93",
+          "link": "http://www.bbc.co.uk/programmes/p0pqyvr1",
+          "date": "Wed, 02 Dec 2026 05:29:00 +0000"
+        },
+        {
+          "title": "North Korea leader on historic visit to China",
+          "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
+          "date": "Tue, 01 Dec 2026 16:53:00 +0000"
+        },
         {
           "title": "US judge halts firing squad execution of army killer",
           "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
@@ -30,30 +45,25 @@
           "title": "Dozens killed in government airstrikes in Myanmar",
           "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
           "date": "Sun, 29 Nov 2026 04:30:00 +0000"
-        },
-        {
-          "title": "The Happy Pod: Why birdwatching is good for the brain",
-          "link": "http://www.bbc.co.uk/programmes/p0pq8mwm",
-          "date": "Sat, 28 Nov 2026 12:00:00 +0000"
-        },
-        {
-          "title": "US asks Mexicans to contact cartel tip line",
-          "link": "http://www.bbc.co.uk/programmes/p0pqbs0c",
-          "date": "Sat, 28 Nov 2026 04:16:00 +0000"
-        },
-        {
-          "title": "Can Pedro Sanchez hold on to Spain?",
-          "link": "http://www.bbc.co.uk/programmes/p0pq8vbc",
-          "date": "Fri, 27 Nov 2026 16:13:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
+      "fetched_at": "2026-12-02T21:48:52.623332+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
+          "link": "",
+          "date": "Wed, 02 Dec 2026 12:30:00 -0000"
+        },
+        {
+          "title": "Will AI Kill This 100-Year-Old Film Technique? One Director Says It’s up to You",
+          "link": "",
+          "date": "Tue, 01 Dec 2026 16:59:00 -0000"
+        },
         {
           "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
           "link": "",
@@ -83,25 +93,35 @@
           "title": "A Rare Nationwide Ground Stop Brings All US Air Traffic to a Standstill",
           "link": "",
           "date": "Mon, 16 Nov 2026 12:21:00 -0000"
-        },
-        {
-          "title": "A Desk Drawer Discovery Sheds New Light on 'I Have a Dream' Speech",
-          "link": "",
-          "date": "Fri, 13 Nov 2026 15:37:00 -0000"
-        },
-        {
-          "title": "US Traffic Fatalities Reach Their Lowest Point in More Than a Decade",
-          "link": "",
-          "date": "Thu, 12 Nov 2026 14:10:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
+      "fetched_at": "2026-12-02T21:48:52.623332+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "date": "Wed, 02 Dec 2026 07:59:13 -0500"
+        },
+        {
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "date": "Wed, 02 Dec 2026 07:06:30 -0500"
+        },
+        {
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "date": "Wed, 02 Dec 2026 05:22:26 -0500"
+        },
+        {
+          "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+          "date": "Tue, 01 Dec 2026 19:01:48 -0500"
+        },
         {
           "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
           "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
@@ -113,43 +133,33 @@
           "date": "Tue, 01 Dec 2026 05:38:36 -0500"
         },
         {
+          "title": "David Foster, the man behind the world's biggest love songs, is still a piano man",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-kennedy-center-honors-piano-man",
+          "date": "Tue, 01 Dec 2026 04:45:14 -0500"
+        },
+        {
           "title": "Ukrainians adapt to Russian attacks on railway system",
           "link": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
           "date": "Tue, 01 Dec 2026 04:45:02 -0500"
-        },
-        {
-          "title": "Canadian government detects suspected AI-assisted cyberattack",
-          "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-          "date": "Tue, 01 Dec 2026 01:21:51 -0500"
-        },
-        {
-          "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "date": "Mon, 30 Nov 2026 20:47:24 -0500"
-        },
-        {
-          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "date": "Mon, 30 Nov 2026 15:46:16 -0500"
-        },
-        {
-          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-          "date": "Mon, 30 Nov 2026 10:52:50 -0500"
-        },
-        {
-          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-          "date": "Mon, 30 Nov 2026 07:20:11 -0500"
         }
       ],
-      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
+      "fetched_at": "2026-12-02T21:48:52.623332+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+          "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+          "date": "Wed, 02 Dec 2026 16:56:00 GMT"
+        },
+        {
+          "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+          "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+          "date": "Wed, 02 Dec 2026 07:00:25 GMT"
+        },
         {
           "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
           "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
@@ -166,14 +176,9 @@
           "date": "Thu, 26 Nov 2026 12:37:42 GMT"
         },
         {
-          "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-          "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-          "date": "Thu, 26 Nov 2026 00:39:10 GMT"
-        },
-        {
-          "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-          "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-          "date": "Wed, 25 Nov 2026 14:03:18 GMT"
+          "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+          "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+          "date": "Tue, 01 Dec 2026 17:18:09 GMT"
         },
         {
           "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
@@ -184,14 +189,9 @@
           "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
           "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
           "date": "Mon, 30 Nov 2026 19:51:44 GMT"
-        },
-        {
-          "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
-          "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
-          "date": "Mon, 30 Nov 2026 18:21:19 GMT"
         }
       ],
-      "fetched_at": "2026-12-01T16:21:47.127121+00:00"
+      "fetched_at": "2026-12-02T21:48:52.623332+00:00"
     }
   ]
 }
