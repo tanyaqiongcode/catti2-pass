@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:17:32.597534+00:00",
+  "updated": "2026-12-05T08:09:55.733605+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -55,6 +55,11 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "The World’s Largest Wildlife Crossing Opens in California",
+          "link": "",
+          "date": "Fri, 04 Dec 2026 14:40:00 -0000"
+        },
+        {
           "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
           "link": "",
           "date": "Thu, 03 Dec 2026 17:00:00 -0000"
@@ -88,14 +93,9 @@
           "title": "A New Octopus Study Spotlights Nature’s Most Extreme Escape Artists",
           "link": "",
           "date": "Wed, 18 Nov 2026 11:59:00 -0000"
-        },
-        {
-          "title": "Spacex’s Starship Makes History With Midair Catch Upon Return to Earth",
-          "link": "",
-          "date": "Tue, 17 Nov 2026 12:56:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-04T01:17:32.597534+00:00"
+      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
     },
     {
       "id": "npr-world",
@@ -103,53 +103,58 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "date": "Fri, 04 Dec 2026 12:45:22 -0500"
+        },
+        {
+          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "date": "Fri, 04 Dec 2026 11:21:45 -0500"
+        },
+        {
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+          "date": "Fri, 04 Dec 2026 06:42:37 -0500"
+        },
+        {
+          "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "date": "Fri, 04 Dec 2026 06:40:42 -0500"
+        },
+        {
+          "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+          "date": "Fri, 04 Dec 2026 05:00:00 -0500"
+        },
+        {
+          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+          "date": "Fri, 04 Dec 2026 02:12:34 -0500"
+        },
+        {
+          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+          "date": "Fri, 04 Dec 2026 01:32:22 -0500"
+        },
+        {
           "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
           "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
           "date": "Thu, 03 Dec 2026 12:34:54 -0500"
-        },
-        {
-          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-          "date": "Thu, 03 Dec 2026 09:26:00 -0500"
-        },
-        {
-          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-          "date": "Thu, 03 Dec 2026 07:24:02 -0500"
-        },
-        {
-          "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-          "date": "Thu, 03 Dec 2026 06:44:42 -0500"
-        },
-        {
-          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-          "date": "Thu, 03 Dec 2026 01:55:46 -0500"
-        },
-        {
-          "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-          "date": "Thu, 03 Dec 2026 01:42:51 -0500"
-        },
-        {
-          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
-          "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-          "date": "Wed, 02 Dec 2026 07:59:13 -0500"
-        },
-        {
-          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-          "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-          "date": "Wed, 02 Dec 2026 07:06:30 -0500"
         }
       ],
-      "fetched_at": "2026-12-04T01:17:32.597534+00:00"
+      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+          "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+          "date": "Fri, 04 Dec 2026 07:00:39 GMT"
+        },
         {
           "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
           "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
@@ -171,27 +176,22 @@
           "date": "Wed, 02 Dec 2026 16:56:00 GMT"
         },
         {
-          "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-          "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-          "date": "Wed, 02 Dec 2026 07:00:25 GMT"
+          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+          "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+          "date": "Sat, 05 Dec 2026 06:33:58 GMT"
         },
         {
-          "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-          "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-          "date": "Thu, 03 Dec 2026 20:07:38 GMT"
+          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+          "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+          "date": "Fri, 04 Dec 2026 18:38:47 GMT"
         },
         {
-          "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-          "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-          "date": "Thu, 03 Dec 2026 17:27:47 GMT"
-        },
-        {
-          "title": "British police fly to Grenada to investigate suspicious death of UK national",
-          "link": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-          "date": "Thu, 03 Dec 2026 14:57:17 GMT"
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "date": "Fri, 04 Dec 2026 14:14:50 GMT"
         }
       ],
-      "fetched_at": "2026-12-04T01:17:32.597534+00:00"
+      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
     }
   ]
 }
