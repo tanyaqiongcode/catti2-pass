@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:09:55.733605+00:00",
+  "updated": "2026-12-06T07:55:20.891846+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -7,47 +7,47 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
         {
+          "title": "US military executes Fort Hood killer by firing squad",
+          "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
+          "date": "Sun, 06 Dec 2026 03:50:00 +0000"
+        },
+        {
+          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+          "link": "http://www.bbc.co.uk/programmes/p0prhpss",
+          "date": "Sat, 05 Dec 2026 12:00:00 +0000"
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton jailed",
+          "link": "http://www.bbc.co.uk/programmes/p0prm60c",
+          "date": "Sat, 05 Dec 2026 03:49:00 +0000"
+        },
+        {
+          "title": "Five killed in explosion at Russian nuclear facility",
+          "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
+          "date": "Fri, 04 Dec 2026 16:08:00 +0000"
+        },
+        {
+          "title": "Jensen Huang gets fierce public grilling in Congress",
+          "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
+          "date": "Fri, 04 Dec 2026 05:15:00 +0000"
+        },
+        {
+          "title": "This year's El Niño weather pattern strongest ever",
+          "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
+          "date": "Thu, 03 Dec 2026 16:32:00 +0000"
+        },
+        {
+          "title": "Execution of US Army mass shooter set to proceed",
+          "link": "http://www.bbc.co.uk/programmes/p0pr5k7w",
+          "date": "Thu, 03 Dec 2026 05:37:00 +0000"
+        },
+        {
           "title": "US concerned Ukraine war threat is growing",
           "link": "http://www.bbc.co.uk/programmes/p0pr215s",
           "date": "Wed, 02 Dec 2026 14:35:00 +0000"
-        },
-        {
-          "title": "British screen legend Michael Caine dies aged 93",
-          "link": "http://www.bbc.co.uk/programmes/p0pqyvr1",
-          "date": "Wed, 02 Dec 2026 05:29:00 +0000"
-        },
-        {
-          "title": "North Korea leader on historic visit to China",
-          "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
-          "date": "Tue, 01 Dec 2026 16:53:00 +0000"
-        },
-        {
-          "title": "US judge halts firing squad execution of army killer",
-          "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
-          "date": "Tue, 01 Dec 2026 05:25:00 +0000"
-        },
-        {
-          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
-          "link": "http://www.bbc.co.uk/programmes/p0pqnv8k",
-          "date": "Mon, 30 Nov 2026 16:37:00 +0000"
-        },
-        {
-          "title": "Spain's right-wing parties claim election victory",
-          "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
-          "date": "Mon, 30 Nov 2026 05:26:00 +0000"
-        },
-        {
-          "title": "The Global Story: How to prove a genocide",
-          "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
-          "date": "Sun, 29 Nov 2026 20:00:00 +0000"
-        },
-        {
-          "title": "Dozens killed in government airstrikes in Myanmar",
-          "link": "http://www.bbc.co.uk/programmes/p0pqgb4r",
-          "date": "Sun, 29 Nov 2026 04:30:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-02T21:48:52.623332+00:00"
+      "fetched_at": "2026-12-06T07:55:20.891846+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,28 @@
           "date": "Wed, 18 Nov 2026 11:59:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
+      "fetched_at": "2026-12-06T07:55:20.891846+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Young Nigerians going off campus and getting online as social media industry booms",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+          "date": "Sat, 05 Dec 2026 17:48:43 -0500"
+        },
+        {
+          "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "date": "Sat, 05 Dec 2026 07:00:00 -0500"
+        },
+        {
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "date": "Sat, 05 Dec 2026 05:43:08 -0500"
+        },
         {
           "title": "Planes drop leaflets over Havana calling for free Cuban elections",
           "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
@@ -126,24 +141,9 @@
           "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
           "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
           "date": "Fri, 04 Dec 2026 05:00:00 -0500"
-        },
-        {
-          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-          "date": "Fri, 04 Dec 2026 02:12:34 -0500"
-        },
-        {
-          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-          "date": "Fri, 04 Dec 2026 01:32:22 -0500"
-        },
-        {
-          "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-          "date": "Thu, 03 Dec 2026 12:34:54 -0500"
         }
       ],
-      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
+      "fetched_at": "2026-12-06T07:55:20.891846+00:00"
     },
     {
       "id": "guardian-world",
@@ -191,7 +191,7 @@
           "date": "Fri, 04 Dec 2026 14:14:50 GMT"
         }
       ],
-      "fetched_at": "2026-12-05T08:09:55.733605+00:00"
+      "fetched_at": "2026-12-06T07:55:20.891846+00:00"
     }
   ]
 }
