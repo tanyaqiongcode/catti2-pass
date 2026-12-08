@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-07T08:42:26.949663+00:00",
+  "updated": "2026-12-08T11:04:27.799916+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "NASA publishes 'magical' first images from new telescope",
+          "link": "http://www.bbc.co.uk/programmes/p0ps164l",
+          "date": "Tue, 08 Dec 2026 05:53:00 +0000"
+        },
+        {
+          "title": "Global battery giant suffers cyber attack",
+          "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
+          "date": "Mon, 07 Dec 2026 16:05:00 +0000"
+        },
         {
           "title": "Eisenkot announces new government to oust Netanyahu",
           "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
@@ -35,25 +45,20 @@
           "title": "Five killed in explosion at Russian nuclear facility",
           "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
           "date": "Fri, 04 Dec 2026 16:08:00 +0000"
-        },
-        {
-          "title": "Jensen Huang gets fierce public grilling in Congress",
-          "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
-          "date": "Fri, 04 Dec 2026 05:15:00 +0000"
-        },
-        {
-          "title": "This year's El Niño weather pattern strongest ever",
-          "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
-          "date": "Thu, 03 Dec 2026 16:32:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-07T08:42:26.949663+00:00"
+      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "Gaza’s Tent Cities Flood Amid Heavy Rains",
+          "link": "",
+          "date": "Mon, 07 Dec 2026 12:57:00 -0000"
+        },
         {
           "title": "The World’s Largest Wildlife Crossing Opens in California",
           "link": "",
@@ -88,20 +93,35 @@
           "title": "How a California Freeway Ban Could Impact a Self-Driving Car Company",
           "link": "",
           "date": "Thu, 19 Nov 2026 14:25:00 -0000"
-        },
-        {
-          "title": "A New Octopus Study Spotlights Nature’s Most Extreme Escape Artists",
-          "link": "",
-          "date": "Wed, 18 Nov 2026 11:59:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-07T08:42:26.949663+00:00"
+      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+          "date": "Tue, 08 Dec 2026 04:43:55 -0500"
+        },
+        {
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "date": "Mon, 07 Dec 2026 10:38:13 -0500"
+        },
+        {
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "date": "Mon, 07 Dec 2026 08:51:42 -0500"
+        },
+        {
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "date": "Mon, 07 Dec 2026 07:09:08 -0500"
+        },
         {
           "title": "Israel's Gadi Eisenkot announces formation of government",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
@@ -113,7 +133,7 @@
           "date": "Sun, 06 Dec 2026 17:49:03 -0500"
         },
         {
-          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
           "date": "Sun, 06 Dec 2026 15:46:57 -0500"
         },
@@ -121,35 +141,20 @@
           "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
           "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
           "date": "Sun, 06 Dec 2026 12:13:38 -0500"
-        },
-        {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "date": "Sun, 06 Dec 2026 09:55:35 -0500"
-        },
-        {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-          "date": "Sun, 06 Dec 2026 04:20:25 -0500"
-        },
-        {
-          "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-          "date": "Sun, 06 Dec 2026 03:53:14 -0500"
-        },
-        {
-          "title": "Young Nigerians going off campus and getting online as social media industry booms",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-          "date": "Sat, 05 Dec 2026 17:48:43 -0500"
         }
       ],
-      "fetched_at": "2026-12-07T08:42:26.949663+00:00"
+      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+          "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+          "date": "Tue, 08 Dec 2026 05:00:51 GMT"
+        },
         {
           "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
           "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
@@ -171,27 +176,22 @@
           "date": "Thu, 03 Dec 2026 00:01:35 GMT"
         },
         {
-          "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-          "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-          "date": "Wed, 02 Dec 2026 16:56:00 GMT"
+          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+          "date": "Tue, 08 Dec 2026 10:24:55 GMT"
         },
         {
-          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-          "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-          "date": "Sat, 05 Dec 2026 06:33:58 GMT"
+          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+          "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+          "date": "Mon, 07 Dec 2026 17:22:04 GMT"
         },
         {
-          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-          "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-          "date": "Fri, 04 Dec 2026 18:38:47 GMT"
-        },
-        {
-          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-          "date": "Fri, 04 Dec 2026 14:14:50 GMT"
+          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+          "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "date": "Mon, 07 Dec 2026 11:00:24 GMT"
         }
       ],
-      "fetched_at": "2026-12-07T08:42:26.949663+00:00"
+      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
     }
   ]
 }
