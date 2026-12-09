@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-08T11:04:27.799916+00:00",
+  "updated": "2026-12-09T11:47:21.117808+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Chinese executive accused of smuggling Nvidia chips to China",
+          "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
+          "date": "Wed, 09 Dec 2026 05:34:00 +0000"
+        },
+        {
+          "title": "Germany gets first far-right state premier since WW2",
+          "link": "http://www.bbc.co.uk/programmes/p0ps52pp",
+          "date": "Tue, 08 Dec 2026 16:30:00 +0000"
+        },
         {
           "title": "NASA publishes 'magical' first images from new telescope",
           "link": "http://www.bbc.co.uk/programmes/p0ps164l",
@@ -35,19 +45,9 @@
           "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
           "link": "http://www.bbc.co.uk/programmes/p0prhpss",
           "date": "Sat, 05 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Ex-Trump adviser John Bolton jailed",
-          "link": "http://www.bbc.co.uk/programmes/p0prm60c",
-          "date": "Sat, 05 Dec 2026 03:49:00 +0000"
-        },
-        {
-          "title": "Five killed in explosion at Russian nuclear facility",
-          "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
-          "date": "Fri, 04 Dec 2026 16:08:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
+      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Thu, 19 Nov 2026 14:25:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
+      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
-          "date": "Tue, 08 Dec 2026 04:43:55 -0500"
+          "title": "Syrians celebrate the anniversary of the fall of a dictator",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+          "date": "Wed, 09 Dec 2026 05:00:00 -0500"
         },
         {
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "date": "Mon, 07 Dec 2026 10:38:13 -0500"
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "date": "Wed, 09 Dec 2026 03:40:12 -0500"
         },
         {
-          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-          "date": "Mon, 07 Dec 2026 08:51:42 -0500"
+          "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+          "date": "Wed, 09 Dec 2026 01:49:16 -0500"
         },
         {
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-          "date": "Mon, 07 Dec 2026 07:09:08 -0500"
+          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+          "date": "Tue, 08 Dec 2026 19:00:54 -0500"
         },
         {
-          "title": "Israel's Gadi Eisenkot announces formation of government",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-          "date": "Sun, 06 Dec 2026 17:49:07 -0500"
+          "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+          "date": "Tue, 08 Dec 2026 18:15:44 -0500"
         },
         {
-          "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-          "date": "Sun, 06 Dec 2026 17:49:03 -0500"
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+          "date": "Tue, 08 Dec 2026 15:34:56 -0500"
         },
         {
-          "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-          "date": "Sun, 06 Dec 2026 15:46:57 -0500"
+          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+          "date": "Tue, 08 Dec 2026 08:59:29 -0500"
         },
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "date": "Sun, 06 Dec 2026 12:13:38 -0500"
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "date": "Tue, 08 Dec 2026 07:29:28 -0500"
         }
       ],
-      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
+      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
     },
     {
       "id": "guardian-world",
@@ -151,47 +151,47 @@
       "url": "https://www.theguardian.com/world/rss",
       "items": [
         {
+          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+          "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+          "date": "Wed, 09 Dec 2026 11:00:38 GMT"
+        },
+        {
+          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+          "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+          "date": "Wed, 09 Dec 2026 11:00:37 GMT"
+        },
+        {
+          "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+          "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+          "date": "Wed, 09 Dec 2026 06:00:03 GMT"
+        },
+        {
+          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+          "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+          "date": "Tue, 08 Dec 2026 12:40:52 GMT"
+        },
+        {
           "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
           "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
           "date": "Tue, 08 Dec 2026 05:00:51 GMT"
         },
         {
-          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-          "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-          "date": "Fri, 04 Dec 2026 07:00:39 GMT"
+          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+          "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+          "date": "Wed, 09 Dec 2026 05:03:03 GMT"
         },
         {
-          "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-          "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-          "date": "Thu, 03 Dec 2026 16:13:15 GMT"
-        },
-        {
-          "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-          "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-          "date": "Thu, 03 Dec 2026 05:00:42 GMT"
-        },
-        {
-          "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-          "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-          "date": "Thu, 03 Dec 2026 00:01:35 GMT"
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+          "date": "Wed, 09 Dec 2026 00:37:21 GMT"
         },
         {
           "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
           "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-          "date": "Tue, 08 Dec 2026 10:24:55 GMT"
-        },
-        {
-          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-          "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-          "date": "Mon, 07 Dec 2026 17:22:04 GMT"
-        },
-        {
-          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-          "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-          "date": "Mon, 07 Dec 2026 11:00:24 GMT"
+          "date": "Tue, 08 Dec 2026 16:52:36 GMT"
         }
       ],
-      "fetched_at": "2026-12-08T11:04:27.799916+00:00"
+      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
     }
   ]
 }
