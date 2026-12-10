@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:47:21.117808+00:00",
+  "updated": "2026-12-10T14:40:15.936475+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -55,6 +55,16 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "Nasa’s Newest Telescope Captures Its First Images of the ‘Invisible Universe’",
+          "link": "",
+          "date": "Wed, 09 Dec 2026 15:14:00 -0000"
+        },
+        {
+          "title": "The Search for Malaysia Airlines Flight MH370 Resumes… 12 Years Later",
+          "link": "",
+          "date": "Tue, 08 Dec 2026 05:00:00 -0000"
+        },
+        {
           "title": "Gaza’s Tent Cities Flood Amid Heavy Rains",
           "link": "",
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
@@ -83,19 +93,9 @@
           "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
           "link": "",
           "date": "Mon, 30 Nov 2026 18:03:00 -0000"
-        },
-        {
-          "title": "26 Years Later: The US Loses Its Measles-Free Status",
-          "link": "",
-          "date": "Fri, 20 Nov 2026 12:38:00 -0000"
-        },
-        {
-          "title": "How a California Freeway Ban Could Impact a Self-Driving Car Company",
-          "link": "",
-          "date": "Thu, 19 Nov 2026 14:25:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
+      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "date": "Thu, 10 Dec 2026 08:18:59 -0500"
+        },
+        {
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+          "date": "Thu, 10 Dec 2026 07:19:15 -0500"
+        },
+        {
+          "title": "What to know about Israel's new government",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+          "date": "Thu, 10 Dec 2026 04:44:44 -0500"
+        },
+        {
+          "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+          "date": "Thu, 10 Dec 2026 02:13:14 -0500"
+        },
+        {
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "date": "Wed, 09 Dec 2026 07:10:33 -0500"
+        },
+        {
           "title": "Syrians celebrate the anniversary of the fall of a dictator",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
           "date": "Wed, 09 Dec 2026 05:00:00 -0500"
         },
         {
+          "title": "The world's billionaires are getting richer. What does that mean for everyone else?",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026",
+          "date": "Wed, 09 Dec 2026 04:40:52 -0500"
+        },
+        {
           "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
           "date": "Wed, 09 Dec 2026 03:40:12 -0500"
-        },
-        {
-          "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-          "date": "Wed, 09 Dec 2026 01:49:16 -0500"
-        },
-        {
-          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-          "date": "Tue, 08 Dec 2026 19:00:54 -0500"
-        },
-        {
-          "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-          "date": "Tue, 08 Dec 2026 18:15:44 -0500"
-        },
-        {
-          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-          "date": "Tue, 08 Dec 2026 15:34:56 -0500"
-        },
-        {
-          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-          "date": "Tue, 08 Dec 2026 08:59:29 -0500"
-        },
-        {
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "date": "Tue, 08 Dec 2026 07:29:28 -0500"
         }
       ],
-      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
+      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
     },
     {
       "id": "guardian-world",
@@ -151,47 +151,47 @@
       "url": "https://www.theguardian.com/world/rss",
       "items": [
         {
-          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-          "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-          "date": "Wed, 09 Dec 2026 11:00:38 GMT"
+          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+          "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+          "date": "Thu, 10 Dec 2026 12:00:27 GMT"
         },
         {
-          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-          "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-          "date": "Wed, 09 Dec 2026 11:00:37 GMT"
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "date": "Thu, 10 Dec 2026 11:52:03 GMT"
         },
         {
-          "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-          "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-          "date": "Wed, 09 Dec 2026 06:00:03 GMT"
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
         },
         {
-          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-          "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-          "date": "Tue, 08 Dec 2026 12:40:52 GMT"
+          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+          "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
         },
         {
-          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-          "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-          "date": "Tue, 08 Dec 2026 05:00:51 GMT"
+          "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+          "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+          "date": "Thu, 10 Dec 2026 06:00:19 GMT"
         },
         {
-          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-          "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-          "date": "Wed, 09 Dec 2026 05:03:03 GMT"
+          "title": "Chileans turn on far-right president who took power after election landslide",
+          "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+          "date": "Thu, 10 Dec 2026 11:00:26 GMT"
         },
         {
-          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-          "date": "Wed, 09 Dec 2026 00:37:21 GMT"
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "date": "Wed, 09 Dec 2026 23:29:12 GMT"
         },
         {
-          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-          "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-          "date": "Tue, 08 Dec 2026 16:52:36 GMT"
+          "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+          "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+          "date": "Wed, 09 Dec 2026 22:21:04 GMT"
         }
       ],
-      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
+      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
     }
   ]
 }
