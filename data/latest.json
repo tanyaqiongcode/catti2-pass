@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:40:15.936475+00:00",
+  "updated": "2026-12-11T15:30:08.782660+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -55,6 +55,16 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "New Data Shows the Planet Just Exceeded an Alarming Milestone for the First Time",
+          "link": "",
+          "date": "Fri, 11 Dec 2026 12:56:00 -0000"
+        },
+        {
+          "title": "This Cave Painting Has the Oldest Hand Print on the Planet",
+          "link": "",
+          "date": "Thu, 10 Dec 2026 17:17:00 -0000"
+        },
+        {
           "title": "Nasa’s Newest Telescope Captures Its First Images of the ‘Invisible Universe’",
           "link": "",
           "date": "Wed, 09 Dec 2026 15:14:00 -0000"
@@ -83,25 +93,30 @@
           "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
           "link": "",
           "date": "Wed, 02 Dec 2026 12:30:00 -0000"
-        },
-        {
-          "title": "Will AI Kill This 100-Year-Old Film Technique? One Director Says It’s up to You",
-          "link": "",
-          "date": "Tue, 01 Dec 2026 16:59:00 -0000"
-        },
-        {
-          "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
-          "link": "",
-          "date": "Mon, 30 Nov 2026 18:03:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
+      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Indonesia elects new vice president as authorities probe alleged plot",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "date": "Fri, 11 Dec 2026 08:55:39 -0500"
+        },
+        {
+          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "date": "Fri, 11 Dec 2026 07:14:30 -0500"
+        },
+        {
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+          "date": "Thu, 10 Dec 2026 09:58:59 -0500"
+        },
         {
           "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
           "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
@@ -118,32 +133,17 @@
           "date": "Thu, 10 Dec 2026 04:44:44 -0500"
         },
         {
+          "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+          "date": "Thu, 10 Dec 2026 04:44:25 -0500"
+        },
+        {
           "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
           "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
           "date": "Thu, 10 Dec 2026 02:13:14 -0500"
-        },
-        {
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-          "date": "Wed, 09 Dec 2026 07:10:33 -0500"
-        },
-        {
-          "title": "Syrians celebrate the anniversary of the fall of a dictator",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-          "date": "Wed, 09 Dec 2026 05:00:00 -0500"
-        },
-        {
-          "title": "The world's billionaires are getting richer. What does that mean for everyone else?",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026",
-          "date": "Wed, 09 Dec 2026 04:40:52 -0500"
-        },
-        {
-          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-          "date": "Wed, 09 Dec 2026 03:40:12 -0500"
         }
       ],
-      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
+      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
     },
     {
       "id": "guardian-world",
@@ -151,19 +151,19 @@
       "url": "https://www.theguardian.com/world/rss",
       "items": [
         {
-          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-          "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "date": "Thu, 10 Dec 2026 12:00:27 GMT"
+          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "date": "Fri, 11 Dec 2026 11:48:18 GMT"
         },
         {
           "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
           "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "date": "Thu, 10 Dec 2026 11:52:03 GMT"
+          "date": "Thu, 10 Dec 2026 17:42:51 GMT"
         },
         {
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
+          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+          "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+          "date": "Thu, 10 Dec 2026 12:00:27 GMT"
         },
         {
           "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
@@ -171,27 +171,27 @@
           "date": "Thu, 10 Dec 2026 06:00:20 GMT"
         },
         {
-          "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-          "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-          "date": "Thu, 10 Dec 2026 06:00:19 GMT"
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
         },
         {
-          "title": "Chileans turn on far-right president who took power after election landslide",
-          "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-          "date": "Thu, 10 Dec 2026 11:00:26 GMT"
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "date": "Fri, 11 Dec 2026 12:00:06 GMT"
         },
         {
-          "title": "Colombia president says his helicopter targeted in drone attack",
-          "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-          "date": "Wed, 09 Dec 2026 23:29:12 GMT"
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "date": "Fri, 11 Dec 2026 06:23:16 GMT"
         },
         {
-          "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-          "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-          "date": "Wed, 09 Dec 2026 22:21:04 GMT"
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+          "date": "Thu, 10 Dec 2026 20:13:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-10T14:40:15.936475+00:00"
+      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
     }
   ]
 }
