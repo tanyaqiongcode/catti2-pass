@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:30:08.782660+00:00",
+  "updated": "2026-12-12T14:57:30.007098+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -7,47 +7,47 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
         {
+          "title": "The Happy Pod: Birthday wishes to our baby, from the world",
+          "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
+          "date": "Sat, 12 Dec 2026 12:00:00 +0000"
+        },
+        {
+          "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+          "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
+          "date": "Sat, 12 Dec 2026 04:38:00 +0000"
+        },
+        {
+          "title": "Passport hacker: 'I wanted to expose security risk'",
+          "link": "http://www.bbc.co.uk/programmes/p0psrxh3",
+          "date": "Fri, 11 Dec 2026 16:16:00 +0000"
+        },
+        {
+          "title": "Eisenkot ousts Netanyahu as Israeli PM",
+          "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
+          "date": "Fri, 11 Dec 2026 06:02:00 +0000"
+        },
+        {
+          "title": "2027 is predicted to be hottest year on record",
+          "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
+          "date": "Thu, 10 Dec 2026 15:36:00 +0000"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's salary to $1",
+          "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
+          "date": "Thu, 10 Dec 2026 05:39:00 +0000"
+        },
+        {
+          "title": "An impromptu public holiday takes place in Iran",
+          "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
+          "date": "Wed, 09 Dec 2026 16:08:00 +0000"
+        },
+        {
           "title": "Chinese executive accused of smuggling Nvidia chips to China",
           "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
           "date": "Wed, 09 Dec 2026 05:34:00 +0000"
-        },
-        {
-          "title": "Germany gets first far-right state premier since WW2",
-          "link": "http://www.bbc.co.uk/programmes/p0ps52pp",
-          "date": "Tue, 08 Dec 2026 16:30:00 +0000"
-        },
-        {
-          "title": "NASA publishes 'magical' first images from new telescope",
-          "link": "http://www.bbc.co.uk/programmes/p0ps164l",
-          "date": "Tue, 08 Dec 2026 05:53:00 +0000"
-        },
-        {
-          "title": "Global battery giant suffers cyber attack",
-          "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
-          "date": "Mon, 07 Dec 2026 16:05:00 +0000"
-        },
-        {
-          "title": "Eisenkot announces new government to oust Netanyahu",
-          "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
-          "date": "Mon, 07 Dec 2026 05:21:00 +0000"
-        },
-        {
-          "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-          "link": "http://www.bbc.co.uk/programmes/p0prgyxf",
-          "date": "Sun, 06 Dec 2026 20:00:00 +0000"
-        },
-        {
-          "title": "US military executes Fort Hood killer by firing squad",
-          "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
-          "date": "Sun, 06 Dec 2026 03:50:00 +0000"
-        },
-        {
-          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
-          "link": "http://www.bbc.co.uk/programmes/p0prhpss",
-          "date": "Sat, 05 Dec 2026 12:00:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-09T11:47:21.117808+00:00"
+      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,43 @@
           "date": "Wed, 02 Dec 2026 12:30:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
+      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "date": "Sat, 12 Dec 2026 09:05:15 -0500"
+        },
+        {
+          "title": "Will the UN enter the new year without a secretary-general?",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+          "date": "Sat, 12 Dec 2026 07:40:41 -0500"
+        },
+        {
+          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+          "date": "Sat, 12 Dec 2026 05:00:00 -0500"
+        },
+        {
+          "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+          "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "date": "Sat, 12 Dec 2026 04:18:01 -0500"
+        },
+        {
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "date": "Fri, 11 Dec 2026 17:05:31 -0500"
+        },
+        {
+          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+          "date": "Fri, 11 Dec 2026 13:26:52 -0500"
+        },
         {
           "title": "Indonesia elects new vice president as authorities probe alleged plot",
           "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
@@ -111,39 +141,9 @@
           "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
           "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
           "date": "Fri, 11 Dec 2026 07:14:30 -0500"
-        },
-        {
-          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-          "date": "Thu, 10 Dec 2026 09:58:59 -0500"
-        },
-        {
-          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-          "date": "Thu, 10 Dec 2026 08:18:59 -0500"
-        },
-        {
-          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-          "date": "Thu, 10 Dec 2026 07:19:15 -0500"
-        },
-        {
-          "title": "What to know about Israel's new government",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-          "date": "Thu, 10 Dec 2026 04:44:44 -0500"
-        },
-        {
-          "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-          "date": "Thu, 10 Dec 2026 04:44:25 -0500"
-        },
-        {
-          "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
-          "date": "Thu, 10 Dec 2026 02:13:14 -0500"
         }
       ],
-      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
+      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
     },
     {
       "id": "guardian-world",
@@ -191,7 +191,7 @@
           "date": "Thu, 10 Dec 2026 20:13:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-11T15:30:08.782660+00:00"
+      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
     }
   ]
 }
