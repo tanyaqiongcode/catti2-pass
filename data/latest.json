@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-12T14:57:30.007098+00:00",
+  "updated": "2026-12-13T13:41:27.649129+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Serbia in mourning after deadly explosion at weapons factory",
+          "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
+          "date": "Sun, 13 Dec 2026 04:38:00 +0000"
+        },
         {
           "title": "The Happy Pod: Birthday wishes to our baby, from the world",
           "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
@@ -40,14 +45,9 @@
           "title": "An impromptu public holiday takes place in Iran",
           "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
           "date": "Wed, 09 Dec 2026 16:08:00 +0000"
-        },
-        {
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
-          "date": "Wed, 09 Dec 2026 05:34:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
+      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Wed, 02 Dec 2026 12:30:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
+      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-          "date": "Sat, 12 Dec 2026 09:05:15 -0500"
+          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+          "date": "Sun, 13 Dec 2026 07:45:12 -0500"
         },
         {
-          "title": "Will the UN enter the new year without a secretary-general?",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-          "date": "Sat, 12 Dec 2026 07:40:41 -0500"
+          "title": "UNRWA's interim chief fights to keep the agency alive",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+          "date": "Sun, 13 Dec 2026 07:15:46 -0500"
         },
         {
-          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-          "date": "Sat, 12 Dec 2026 05:00:00 -0500"
+          "title": "Stonehenge will host weddings starting in 2027",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027",
+          "date": "Sun, 13 Dec 2026 07:15:43 -0500"
         },
         {
-          "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
-          "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "date": "Sat, 12 Dec 2026 04:18:01 -0500"
+          "title": "Deported to a country she has no ties to, a longtime U.S. worker waits in limbo",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo",
+          "date": "Sun, 13 Dec 2026 07:15:37 -0500"
         },
         {
-          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-          "date": "Fri, 11 Dec 2026 17:05:31 -0500"
+          "title": "Protest against Israel's new government leads to arrests",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "date": "Sun, 13 Dec 2026 06:52:27 -0500"
         },
         {
-          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-          "date": "Fri, 11 Dec 2026 13:26:52 -0500"
+          "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+          "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+          "date": "Sun, 13 Dec 2026 05:00:00 -0500"
         },
         {
-          "title": "Indonesia elects new vice president as authorities probe alleged plot",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-          "date": "Fri, 11 Dec 2026 08:55:39 -0500"
+          "title": "New law bans Japanese princess from becoming empress, prompting protests",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+          "date": "Sun, 13 Dec 2026 04:07:25 -0500"
         },
         {
-          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-          "date": "Fri, 11 Dec 2026 07:14:30 -0500"
+          "title": "Massive explosion rips through Serbian sky early Saturday morning",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+          "date": "Sat, 12 Dec 2026 18:15:10 -0500"
         }
       ],
-      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
+      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
     },
     {
       "id": "guardian-world",
@@ -191,7 +191,7 @@
           "date": "Thu, 10 Dec 2026 20:13:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-12T14:57:30.007098+00:00"
+      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
     }
   ]
 }
