@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:41:27.649129+00:00",
+  "updated": "2026-12-14T14:38:30.590960+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -55,6 +55,11 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "Benjamin Netanyahu Ousted as Prime Minister of Israel",
+          "link": "",
+          "date": "Mon, 14 Dec 2026 14:03:00 -0000"
+        },
+        {
           "title": "New Data Shows the Planet Just Exceeded an Alarming Milestone for the First Time",
           "link": "",
           "date": "Fri, 11 Dec 2026 12:56:00 -0000"
@@ -88,14 +93,9 @@
           "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
           "link": "",
           "date": "Thu, 03 Dec 2026 17:00:00 -0000"
-        },
-        {
-          "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
-          "link": "",
-          "date": "Wed, 02 Dec 2026 12:30:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
+      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
     },
     {
       "id": "npr-world",
@@ -103,53 +103,68 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-          "date": "Sun, 13 Dec 2026 07:45:12 -0500"
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "date": "Mon, 14 Dec 2026 07:42:40 -0500"
         },
         {
-          "title": "UNRWA's interim chief fights to keep the agency alive",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-          "date": "Sun, 13 Dec 2026 07:15:46 -0500"
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "date": "Mon, 14 Dec 2026 07:02:02 -0500"
         },
         {
-          "title": "Stonehenge will host weddings starting in 2027",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027",
-          "date": "Sun, 13 Dec 2026 07:15:43 -0500"
+          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+          "date": "Mon, 14 Dec 2026 04:03:21 -0500"
         },
         {
-          "title": "Deported to a country she has no ties to, a longtime U.S. worker waits in limbo",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo",
-          "date": "Sun, 13 Dec 2026 07:15:37 -0500"
+          "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "date": "Mon, 14 Dec 2026 01:46:24 -0500"
         },
         {
-          "title": "Protest against Israel's new government leads to arrests",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-          "date": "Sun, 13 Dec 2026 06:52:27 -0500"
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "date": "Sun, 13 Dec 2026 17:28:54 -0500"
         },
         {
-          "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-          "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-          "date": "Sun, 13 Dec 2026 05:00:00 -0500"
+          "title": "A return to Haiti's Hotel Oloffson",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+          "date": "Sun, 13 Dec 2026 17:01:53 -0500"
         },
         {
-          "title": "New law bans Japanese princess from becoming empress, prompting protests",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-          "date": "Sun, 13 Dec 2026 04:07:25 -0500"
+          "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+          "date": "Sun, 13 Dec 2026 17:01:49 -0500"
         },
         {
-          "title": "Massive explosion rips through Serbian sky early Saturday morning",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-          "date": "Sat, 12 Dec 2026 18:15:10 -0500"
+          "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+          "date": "Sun, 13 Dec 2026 17:01:47 -0500"
         }
       ],
-      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
+      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+          "date": "Mon, 14 Dec 2026 13:33:39 GMT"
+        },
+        {
+          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "date": "Mon, 14 Dec 2026 09:57:54 GMT"
+        },
+        {
+          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+          "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+          "date": "Mon, 14 Dec 2026 05:00:27 GMT"
+        },
         {
           "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
           "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
@@ -161,19 +176,9 @@
           "date": "Thu, 10 Dec 2026 17:42:51 GMT"
         },
         {
-          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-          "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "date": "Thu, 10 Dec 2026 12:00:27 GMT"
-        },
-        {
-          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-          "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
-        },
-        {
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "date": "Thu, 10 Dec 2026 06:00:20 GMT"
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "date": "Mon, 14 Dec 2026 01:24:02 GMT"
         },
         {
           "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
@@ -184,14 +189,9 @@
           "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
           "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
           "date": "Fri, 11 Dec 2026 06:23:16 GMT"
-        },
-        {
-          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-          "date": "Thu, 10 Dec 2026 20:13:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
+      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
     }
   ]
 }
