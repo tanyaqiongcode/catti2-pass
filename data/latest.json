@@ -1,11 +1,36 @@
 {
-  "updated": "2026-12-14T14:38:30.590960+00:00",
+  "updated": "2026-12-15T19:42:50.039324+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange",
+          "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
+          "date": "Tue, 15 Dec 2026 15:58:00 +0000"
+        },
+        {
+          "title": "G20 summit overshadowed by Putin video call",
+          "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
+          "date": "Tue, 15 Dec 2026 06:00:00 +0000"
+        },
+        {
+          "title": "Woman drugged and raped by husband speaks to BBC",
+          "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
+          "date": "Mon, 14 Dec 2026 16:41:00 +0000"
+        },
+        {
+          "title": "World leaders gathering in Florida ahead of G20 summit",
+          "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
+          "date": "Mon, 14 Dec 2026 05:31:00 +0000"
+        },
+        {
+          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
+          "link": "http://www.bbc.co.uk/programmes/p0psq520",
+          "date": "Sun, 13 Dec 2026 20:00:00 +0000"
+        },
         {
           "title": "Serbia in mourning after deadly explosion at weapons factory",
           "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
@@ -20,40 +45,20 @@
           "title": "Are planned festive ceasefires in Ukraine just a gesture?",
           "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
           "date": "Sat, 12 Dec 2026 04:38:00 +0000"
-        },
-        {
-          "title": "Passport hacker: 'I wanted to expose security risk'",
-          "link": "http://www.bbc.co.uk/programmes/p0psrxh3",
-          "date": "Fri, 11 Dec 2026 16:16:00 +0000"
-        },
-        {
-          "title": "Eisenkot ousts Netanyahu as Israeli PM",
-          "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
-          "date": "Fri, 11 Dec 2026 06:02:00 +0000"
-        },
-        {
-          "title": "2027 is predicted to be hottest year on record",
-          "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
-          "date": "Thu, 10 Dec 2026 15:36:00 +0000"
-        },
-        {
-          "title": "Nvidia cuts Jensen Huang's salary to $1",
-          "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
-          "date": "Thu, 10 Dec 2026 05:39:00 +0000"
-        },
-        {
-          "title": "An impromptu public holiday takes place in Iran",
-          "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
-          "date": "Wed, 09 Dec 2026 16:08:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-13T13:41:27.649129+00:00"
+      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "After Weeks of Silence, NASA Hears Back From Its Farthest Deep-Space Probe",
+          "link": "",
+          "date": "Tue, 15 Dec 2026 13:45:00 -0000"
+        },
         {
           "title": "Benjamin Netanyahu Ousted as Prime Minister of Israel",
           "link": "",
@@ -88,14 +93,9 @@
           "title": "The World’s Largest Wildlife Crossing Opens in California",
           "link": "",
           "date": "Fri, 04 Dec 2026 14:40:00 -0000"
-        },
-        {
-          "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
-          "link": "",
-          "date": "Thu, 03 Dec 2026 17:00:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
+      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
     },
     {
       "id": "npr-world",
@@ -103,53 +103,63 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-          "date": "Mon, 14 Dec 2026 07:42:40 -0500"
+          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+          "date": "Tue, 15 Dec 2026 14:10:20 -0500"
         },
         {
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-          "date": "Mon, 14 Dec 2026 07:02:02 -0500"
+          "title": "Trump puts himself at the center of G20 in Miami",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "date": "Tue, 15 Dec 2026 12:01:00 -0500"
         },
         {
-          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-          "date": "Mon, 14 Dec 2026 04:03:21 -0500"
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "date": "Tue, 15 Dec 2026 08:58:16 -0500"
         },
         {
-          "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-          "date": "Mon, 14 Dec 2026 01:46:24 -0500"
+          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "date": "Tue, 15 Dec 2026 07:31:01 -0500"
         },
         {
-          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-          "date": "Sun, 13 Dec 2026 17:28:54 -0500"
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "date": "Tue, 15 Dec 2026 06:11:00 -0500"
         },
         {
-          "title": "A return to Haiti's Hotel Oloffson",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
-          "date": "Sun, 13 Dec 2026 17:01:53 -0500"
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "date": "Tue, 15 Dec 2026 05:16:20 -0500"
         },
         {
-          "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
-          "date": "Sun, 13 Dec 2026 17:01:49 -0500"
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+          "date": "Tue, 15 Dec 2026 04:30:15 -0500"
         },
         {
-          "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
-          "date": "Sun, 13 Dec 2026 17:01:47 -0500"
+          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+          "date": "Tue, 15 Dec 2026 03:21:29 -0500"
         }
       ],
-      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
+      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+          "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+          "date": "Tue, 15 Dec 2026 05:00:12 GMT"
+        },
+        {
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "date": "Mon, 14 Dec 2026 22:54:23 GMT"
+        },
         {
           "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
           "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
@@ -166,32 +176,22 @@
           "date": "Mon, 14 Dec 2026 05:00:27 GMT"
         },
         {
-          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "date": "Fri, 11 Dec 2026 11:48:18 GMT"
+          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+          "date": "Tue, 15 Dec 2026 17:31:49 GMT"
         },
         {
-          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "date": "Thu, 10 Dec 2026 17:42:51 GMT"
+          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+          "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+          "date": "Tue, 15 Dec 2026 13:59:12 GMT"
         },
         {
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "date": "Mon, 14 Dec 2026 01:24:02 GMT"
-        },
-        {
-          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-          "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-          "date": "Fri, 11 Dec 2026 12:00:06 GMT"
-        },
-        {
-          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-          "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-          "date": "Fri, 11 Dec 2026 06:23:16 GMT"
+          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "date": "Tue, 15 Dec 2026 13:52:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-14T14:38:30.590960+00:00"
+      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
     }
   ]
 }
