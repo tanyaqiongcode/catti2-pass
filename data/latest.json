@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:42:50.039324+00:00",
+  "updated": "2026-12-16T11:50:18.644519+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,7 +95,7 @@
           "date": "Fri, 04 Dec 2026 14:40:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
+      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
     },
     {
       "id": "npr-world",
@@ -103,12 +103,17 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "date": "Wed, 16 Dec 2026 01:48:18 -0500"
+        },
+        {
           "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
           "date": "Tue, 15 Dec 2026 14:10:20 -0500"
         },
         {
-          "title": "Trump puts himself at the center of G20 in Miami",
+          "title": "Takeaways from the Trump-hosted G20 summit",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
           "date": "Tue, 15 Dec 2026 12:01:00 -0500"
         },
@@ -136,14 +141,9 @@
           "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
           "date": "Tue, 15 Dec 2026 04:30:15 -0500"
-        },
-        {
-          "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-          "date": "Tue, 15 Dec 2026 03:21:29 -0500"
         }
       ],
-      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
+      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
     },
     {
       "id": "guardian-world",
@@ -186,12 +186,12 @@
           "date": "Tue, 15 Dec 2026 13:59:12 GMT"
         },
         {
-          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
           "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
           "date": "Tue, 15 Dec 2026 13:52:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
+      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
     }
   ]
 }
