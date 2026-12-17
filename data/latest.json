@@ -1,11 +1,26 @@
 {
-  "updated": "2026-12-16T11:50:18.644519+00:00",
+  "updated": "2026-12-17T06:16:57.394526+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "UN peacekeepers killed by Israeli artillery in Syria",
+          "link": "http://www.bbc.co.uk/programmes/p0ptp7xg",
+          "date": "Thu, 17 Dec 2026 05:50:00 +0000"
+        },
+        {
+          "title": "Hopes fade for Indian miners missing after blast",
+          "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
+          "date": "Wed, 16 Dec 2026 16:11:00 +0000"
+        },
+        {
+          "title": "G20 wraps but AI and Ukraine divisions remain",
+          "link": "http://www.bbc.co.uk/programmes/p0pth197",
+          "date": "Wed, 16 Dec 2026 05:44:00 +0000"
+        },
         {
           "title": "Russia and Ukraine begin largest prisoner exchange",
           "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
@@ -30,30 +45,20 @@
           "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
           "link": "http://www.bbc.co.uk/programmes/p0psq520",
           "date": "Sun, 13 Dec 2026 20:00:00 +0000"
-        },
-        {
-          "title": "Serbia in mourning after deadly explosion at weapons factory",
-          "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
-          "date": "Sun, 13 Dec 2026 04:38:00 +0000"
-        },
-        {
-          "title": "The Happy Pod: Birthday wishes to our baby, from the world",
-          "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
-          "date": "Sat, 12 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Are planned festive ceasefires in Ukraine just a gesture?",
-          "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
-          "date": "Sat, 12 Dec 2026 04:38:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-15T19:42:50.039324+00:00"
+      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "Canada’s New Foreign Spy Agency",
+          "link": "",
+          "date": "Wed, 16 Dec 2026 17:28:00 -0000"
+        },
         {
           "title": "After Weeks of Silence, NASA Hears Back From Its Farthest Deep-Space Probe",
           "link": "",
@@ -88,20 +93,35 @@
           "title": "Gaza’s Tent Cities Flood Amid Heavy Rains",
           "link": "",
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
-        },
-        {
-          "title": "The World’s Largest Wildlife Crossing Opens in California",
-          "link": "",
-          "date": "Fri, 04 Dec 2026 14:40:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
+      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "date": "Wed, 16 Dec 2026 18:35:16 -0500"
+        },
+        {
+          "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+          "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+          "date": "Wed, 16 Dec 2026 15:51:51 -0500"
+        },
+        {
+          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+          "date": "Wed, 16 Dec 2026 08:58:16 -0500"
+        },
+        {
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "date": "Wed, 16 Dec 2026 07:21:39 -0500"
+        },
         {
           "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -121,35 +141,20 @@
           "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
           "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
           "date": "Tue, 15 Dec 2026 08:58:16 -0500"
-        },
-        {
-          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-          "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-          "date": "Tue, 15 Dec 2026 07:31:01 -0500"
-        },
-        {
-          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-          "date": "Tue, 15 Dec 2026 06:11:00 -0500"
-        },
-        {
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "date": "Tue, 15 Dec 2026 05:16:20 -0500"
-        },
-        {
-          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-          "date": "Tue, 15 Dec 2026 04:30:15 -0500"
         }
       ],
-      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
+      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "date": "Wed, 16 Dec 2026 16:31:39 GMT"
+        },
         {
           "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
           "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
@@ -171,27 +176,22 @@
           "date": "Mon, 14 Dec 2026 09:57:54 GMT"
         },
         {
-          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-          "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-          "date": "Mon, 14 Dec 2026 05:00:27 GMT"
+          "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+          "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+          "date": "Thu, 17 Dec 2026 05:00:05 GMT"
         },
         {
-          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-          "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-          "date": "Tue, 15 Dec 2026 17:31:49 GMT"
+          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "date": "Wed, 16 Dec 2026 20:48:09 GMT"
         },
         {
-          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-          "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-          "date": "Tue, 15 Dec 2026 13:59:12 GMT"
-        },
-        {
-          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-          "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "date": "Tue, 15 Dec 2026 13:52:00 GMT"
+          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+          "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "date": "Wed, 16 Dec 2026 11:01:36 GMT"
         }
       ],
-      "fetched_at": "2026-12-16T11:50:18.644519+00:00"
+      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
     }
   ]
 }
