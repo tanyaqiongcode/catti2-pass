@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:16:57.394526+00:00",
+  "updated": "2026-12-18T05:42:12.504109+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,13 +95,38 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
+      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "date": "Thu, 17 Dec 2026 17:09:22 -0500"
+        },
+        {
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "date": "Thu, 17 Dec 2026 07:13:24 -0500"
+        },
+        {
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "date": "Thu, 17 Dec 2026 05:22:33 -0500"
+        },
+        {
+          "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+          "date": "Thu, 17 Dec 2026 04:26:44 -0500"
+        },
+        {
+          "title": "Is Cuba next? Trump ramps up pressure on Havana",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+          "date": "Thu, 17 Dec 2026 04:21:11 -0500"
+        },
         {
           "title": "Cuba frees 700 prisoners as Trump turns up pressure",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
@@ -116,40 +141,25 @@
           "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
           "date": "Wed, 16 Dec 2026 08:58:16 -0500"
-        },
-        {
-          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-          "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-          "date": "Wed, 16 Dec 2026 07:21:39 -0500"
-        },
-        {
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "date": "Wed, 16 Dec 2026 01:48:18 -0500"
-        },
-        {
-          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-          "date": "Tue, 15 Dec 2026 14:10:20 -0500"
-        },
-        {
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "date": "Tue, 15 Dec 2026 12:01:00 -0500"
-        },
-        {
-          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-          "date": "Tue, 15 Dec 2026 08:58:16 -0500"
         }
       ],
-      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
+      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "date": "Thu, 17 Dec 2026 21:58:47 GMT"
+        },
+        {
+          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+          "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+          "date": "Thu, 17 Dec 2026 09:45:09 GMT"
+        },
         {
           "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
           "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
@@ -166,32 +176,22 @@
           "date": "Mon, 14 Dec 2026 22:54:23 GMT"
         },
         {
-          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-          "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-          "date": "Mon, 14 Dec 2026 13:33:39 GMT"
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "date": "Thu, 17 Dec 2026 19:21:42 GMT"
         },
         {
-          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-          "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "date": "Mon, 14 Dec 2026 09:57:54 GMT"
+          "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+          "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "date": "Thu, 17 Dec 2026 17:52:54 GMT"
         },
         {
-          "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-          "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-          "date": "Thu, 17 Dec 2026 05:00:05 GMT"
-        },
-        {
-          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-          "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-          "date": "Wed, 16 Dec 2026 20:48:09 GMT"
-        },
-        {
-          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-          "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-          "date": "Wed, 16 Dec 2026 11:01:36 GMT"
+          "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+          "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+          "date": "Thu, 17 Dec 2026 16:38:44 GMT"
         }
       ],
-      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
+      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
     }
   ]
 }
