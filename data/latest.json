@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:42:12.504109+00:00",
+  "updated": "2026-12-19T05:31:24.285016+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,13 +95,38 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
+      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+          "date": "Fri, 18 Dec 2026 18:51:57 -0500"
+        },
+        {
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+          "date": "Fri, 18 Dec 2026 06:00:00 -0500"
+        },
+        {
+          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+          "date": "Fri, 18 Dec 2026 05:00:00 -0500"
+        },
+        {
+          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+          "date": "Fri, 18 Dec 2026 04:11:00 -0500"
+        },
+        {
+          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+          "date": "Fri, 18 Dec 2026 04:06:24 -0500"
+        },
         {
           "title": "The EU fines TikTok $2 billion over its 'addictive' design",
           "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
@@ -116,40 +141,20 @@
           "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
           "date": "Thu, 17 Dec 2026 05:22:33 -0500"
-        },
-        {
-          "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-          "date": "Thu, 17 Dec 2026 04:26:44 -0500"
-        },
-        {
-          "title": "Is Cuba next? Trump ramps up pressure on Havana",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-          "date": "Thu, 17 Dec 2026 04:21:11 -0500"
-        },
-        {
-          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-          "date": "Wed, 16 Dec 2026 18:35:16 -0500"
-        },
-        {
-          "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-          "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-          "date": "Wed, 16 Dec 2026 15:51:51 -0500"
-        },
-        {
-          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-          "date": "Wed, 16 Dec 2026 08:58:16 -0500"
         }
       ],
-      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
+      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+          "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "date": "Fri, 18 Dec 2026 20:06:26 GMT"
+        },
         {
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -171,27 +176,22 @@
           "date": "Tue, 15 Dec 2026 05:00:12 GMT"
         },
         {
-          "title": "Morocco appoints first ambassador to Israel to deepen ties",
-          "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-          "date": "Mon, 14 Dec 2026 22:54:23 GMT"
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "date": "Sat, 19 Dec 2026 05:08:46 GMT"
         },
         {
-          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "date": "Thu, 17 Dec 2026 19:21:42 GMT"
+          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+          "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+          "date": "Fri, 18 Dec 2026 20:48:02 GMT"
         },
         {
-          "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-          "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-          "date": "Thu, 17 Dec 2026 17:52:54 GMT"
-        },
-        {
-          "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-          "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-          "date": "Thu, 17 Dec 2026 16:38:44 GMT"
+          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+          "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+          "date": "Fri, 18 Dec 2026 17:18:16 GMT"
         }
       ],
-      "fetched_at": "2026-12-18T05:42:12.504109+00:00"
+      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
     }
   ]
 }
