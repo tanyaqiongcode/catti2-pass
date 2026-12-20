@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:31:24.285016+00:00",
+  "updated": "2026-12-20T05:26:02.504468+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,13 +95,23 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
+      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+          "date": "Sat, 19 Dec 2026 17:27:10 -0500"
+        },
+        {
+          "title": "As in-laws take their property, these widows have no time to mourn",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "date": "Sat, 19 Dec 2026 06:58:09 -0500"
+        },
         {
           "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
@@ -113,7 +123,7 @@
           "date": "Fri, 18 Dec 2026 06:00:00 -0500"
         },
         {
-          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+          "title": "Data centers are booming in Brazil. A climate fight is brewing",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
           "date": "Fri, 18 Dec 2026 05:00:00 -0500"
         },
@@ -131,19 +141,9 @@
           "title": "The EU fines TikTok $2 billion over its 'addictive' design",
           "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
           "date": "Thu, 17 Dec 2026 17:09:22 -0500"
-        },
-        {
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-          "date": "Thu, 17 Dec 2026 07:13:24 -0500"
-        },
-        {
-          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-          "date": "Thu, 17 Dec 2026 05:22:33 -0500"
         }
       ],
-      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
+      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,22 +176,22 @@
           "date": "Tue, 15 Dec 2026 05:00:12 GMT"
         },
         {
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "date": "Sat, 19 Dec 2026 18:33:08 GMT"
+        },
+        {
+          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+          "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "date": "Sat, 19 Dec 2026 11:00:36 GMT"
+        },
+        {
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "date": "Sat, 19 Dec 2026 05:08:46 GMT"
-        },
-        {
-          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-          "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-          "date": "Fri, 18 Dec 2026 20:48:02 GMT"
-        },
-        {
-          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-          "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-          "date": "Fri, 18 Dec 2026 17:18:16 GMT"
+          "date": "Sat, 19 Dec 2026 06:49:56 GMT"
         }
       ],
-      "fetched_at": "2026-12-19T05:31:24.285016+00:00"
+      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
     }
   ]
 }
