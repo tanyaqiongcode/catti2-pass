@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:26:02.504468+00:00",
+  "updated": "2026-12-21T05:58:47.945944+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -7,47 +7,47 @@
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
         {
-          "title": "UN peacekeepers killed by Israeli artillery in Syria",
-          "link": "http://www.bbc.co.uk/programmes/p0ptp7xg",
-          "date": "Thu, 17 Dec 2026 05:50:00 +0000"
+          "title": "Lebanon's PM pleads for unity after Hezbollah rally",
+          "link": "http://www.bbc.co.uk/programmes/p0pvbfqg",
+          "date": "Mon, 21 Dec 2026 05:22:00 +0000"
         },
         {
-          "title": "Hopes fade for Indian miners missing after blast",
-          "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
-          "date": "Wed, 16 Dec 2026 16:11:00 +0000"
+          "title": "The Global Story: Why the US is betting on a controversial cancer test",
+          "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
+          "date": "Sun, 20 Dec 2026 20:00:00 +0000"
         },
         {
-          "title": "G20 wraps but AI and Ukraine divisions remain",
-          "link": "http://www.bbc.co.uk/programmes/p0pth197",
-          "date": "Wed, 16 Dec 2026 05:44:00 +0000"
+          "title": "Violent anti-government protests in Israel",
+          "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
+          "date": "Sun, 20 Dec 2026 04:30:00 +0000"
         },
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange",
-          "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
-          "date": "Tue, 15 Dec 2026 15:58:00 +0000"
+          "title": "The Happy Pod: The gingerbread man that ran away",
+          "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
+          "date": "Sat, 19 Dec 2026 12:00:00 +0000"
         },
         {
-          "title": "G20 summit overshadowed by Putin video call",
-          "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
-          "date": "Tue, 15 Dec 2026 06:00:00 +0000"
+          "title": "Luigi Mangione sentenced to 35 years",
+          "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
+          "date": "Sat, 19 Dec 2026 03:52:00 +0000"
         },
         {
-          "title": "Woman drugged and raped by husband speaks to BBC",
-          "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
-          "date": "Mon, 14 Dec 2026 16:41:00 +0000"
+          "title": "Japan to overhaul its defence and security",
+          "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
+          "date": "Fri, 18 Dec 2026 16:32:00 +0000"
         },
         {
-          "title": "World leaders gathering in Florida ahead of G20 summit",
-          "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
-          "date": "Mon, 14 Dec 2026 05:31:00 +0000"
+          "title": "Intelligence failures not to blame for Bondi Beach shootings",
+          "link": "http://www.bbc.co.uk/programmes/p0ptxtrv",
+          "date": "Fri, 18 Dec 2026 06:10:00 +0000"
         },
         {
-          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
-          "link": "http://www.bbc.co.uk/programmes/p0psq520",
-          "date": "Sun, 13 Dec 2026 20:00:00 +0000"
+          "title": "US Congress defies Trump veto on Epstein files",
+          "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
+          "date": "Thu, 17 Dec 2026 16:55:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-17T06:16:57.394526+00:00"
+      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,33 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
+      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+          "date": "Sun, 20 Dec 2026 17:28:46 -0500"
+        },
+        {
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "date": "Sun, 20 Dec 2026 09:12:40 -0500"
+        },
+        {
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "date": "Sun, 20 Dec 2026 08:41:34 -0500"
+        },
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "date": "Sun, 20 Dec 2026 01:27:11 -0500"
+        },
         {
           "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
@@ -121,35 +141,20 @@
           "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
           "date": "Fri, 18 Dec 2026 06:00:00 -0500"
-        },
-        {
-          "title": "Data centers are booming in Brazil. A climate fight is brewing",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-          "date": "Fri, 18 Dec 2026 05:00:00 -0500"
-        },
-        {
-          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-          "date": "Fri, 18 Dec 2026 04:11:00 -0500"
-        },
-        {
-          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-          "date": "Fri, 18 Dec 2026 04:06:24 -0500"
-        },
-        {
-          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-          "date": "Thu, 17 Dec 2026 17:09:22 -0500"
         }
       ],
-      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
+      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+          "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+          "date": "Sun, 20 Dec 2026 06:00:59 GMT"
+        },
         {
           "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
           "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
@@ -171,27 +176,22 @@
           "date": "Wed, 16 Dec 2026 16:31:39 GMT"
         },
         {
-          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-          "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-          "date": "Tue, 15 Dec 2026 05:00:12 GMT"
+          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+          "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "date": "Mon, 21 Dec 2026 04:51:16 GMT"
         },
         {
-          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "date": "Sat, 19 Dec 2026 18:33:08 GMT"
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "date": "Sun, 20 Dec 2026 23:07:02 GMT"
         },
         {
-          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-          "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-          "date": "Sat, 19 Dec 2026 11:00:36 GMT"
-        },
-        {
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "date": "Sat, 19 Dec 2026 06:49:56 GMT"
+          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "date": "Sun, 20 Dec 2026 14:09:17 GMT"
         }
       ],
-      "fetched_at": "2026-12-20T05:26:02.504468+00:00"
+      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
     }
   ]
 }
