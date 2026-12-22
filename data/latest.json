@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-21T05:58:47.945944+00:00",
+  "updated": "2026-12-22T06:53:32.287599+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Interim head chosen to lead United Nations",
+          "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
+          "date": "Tue, 22 Dec 2026 05:40:00 +0000"
+        },
+        {
+          "title": "European team join investigation of Serbia weapons blast",
+          "link": "http://www.bbc.co.uk/programmes/p0pvgb5v",
+          "date": "Mon, 21 Dec 2026 16:51:00 +0000"
+        },
         {
           "title": "Lebanon's PM pleads for unity after Hezbollah rally",
           "link": "http://www.bbc.co.uk/programmes/p0pvbfqg",
@@ -35,19 +45,9 @@
           "title": "Japan to overhaul its defence and security",
           "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
           "date": "Fri, 18 Dec 2026 16:32:00 +0000"
-        },
-        {
-          "title": "Intelligence failures not to blame for Bondi Beach shootings",
-          "link": "http://www.bbc.co.uk/programmes/p0ptxtrv",
-          "date": "Fri, 18 Dec 2026 06:10:00 +0000"
-        },
-        {
-          "title": "US Congress defies Trump veto on Epstein files",
-          "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
-          "date": "Thu, 17 Dec 2026 16:55:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
+      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,28 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
+      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "UN Security Council backs interim secretary-general",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+          "date": "Mon, 21 Dec 2026 23:12:42 -0500"
+        },
+        {
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "date": "Mon, 21 Dec 2026 07:00:25 -0500"
+        },
+        {
+          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+          "date": "Mon, 21 Dec 2026 04:51:22 -0500"
+        },
         {
           "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
           "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
@@ -126,30 +141,30 @@
           "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
           "date": "Sat, 19 Dec 2026 17:27:10 -0500"
-        },
-        {
-          "title": "As in-laws take their property, these widows have no time to mourn",
-          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-          "date": "Sat, 19 Dec 2026 06:58:09 -0500"
-        },
-        {
-          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-          "date": "Fri, 18 Dec 2026 18:51:57 -0500"
-        },
-        {
-          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-          "date": "Fri, 18 Dec 2026 06:00:00 -0500"
         }
       ],
-      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
+      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+          "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+          "date": "Tue, 22 Dec 2026 05:00:56 GMT"
+        },
+        {
+          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "date": "Mon, 21 Dec 2026 16:37:32 GMT"
+        },
+        {
+          "title": "Storm Diane batters Spain with 20-metre waves",
+          "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+          "date": "Mon, 21 Dec 2026 09:28:17 GMT"
+        },
         {
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
           "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
@@ -161,37 +176,22 @@
           "date": "Fri, 18 Dec 2026 20:06:26 GMT"
         },
         {
-          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-          "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-          "date": "Thu, 17 Dec 2026 21:58:47 GMT"
-        },
-        {
-          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-          "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-          "date": "Thu, 17 Dec 2026 09:45:09 GMT"
-        },
-        {
-          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-          "date": "Wed, 16 Dec 2026 16:31:39 GMT"
-        },
-        {
-          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
           "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "date": "Mon, 21 Dec 2026 04:51:16 GMT"
+          "date": "Mon, 21 Dec 2026 16:32:03 GMT"
+        },
+        {
+          "title": "Escalating US threats against Cuba raise fears of surprise attack",
+          "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+          "date": "Mon, 21 Dec 2026 10:00:31 GMT"
         },
         {
           "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
           "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
           "date": "Sun, 20 Dec 2026 23:07:02 GMT"
-        },
-        {
-          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-          "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-          "date": "Sun, 20 Dec 2026 14:09:17 GMT"
         }
       ],
-      "fetched_at": "2026-12-21T05:58:47.945944+00:00"
+      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
     }
   ]
 }
