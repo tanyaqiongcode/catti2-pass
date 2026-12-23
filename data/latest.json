@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-22T06:53:32.287599+00:00",
+  "updated": "2026-12-23T06:21:12.127895+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Clint Eastwood dies aged 96",
+          "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
+          "date": "Wed, 23 Dec 2026 06:07:00 +0000"
+        },
+        {
+          "title": "US Congress passes export controls on AI chips",
+          "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
+          "date": "Tue, 22 Dec 2026 17:29:00 +0000"
+        },
         {
           "title": "Interim head chosen to lead United Nations",
           "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
@@ -35,19 +45,9 @@
           "title": "The Happy Pod: The gingerbread man that ran away",
           "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
           "date": "Sat, 19 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Luigi Mangione sentenced to 35 years",
-          "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
-          "date": "Sat, 19 Dec 2026 03:52:00 +0000"
-        },
-        {
-          "title": "Japan to overhaul its defence and security",
-          "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
-          "date": "Fri, 18 Dec 2026 16:32:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
+      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
+      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
     },
     {
       "id": "npr-world",
@@ -103,9 +103,34 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "UN Security Council backs interim secretary-general",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-          "date": "Mon, 21 Dec 2026 23:12:42 -0500"
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "date": "Wed, 23 Dec 2026 01:11:14 -0500"
+        },
+        {
+          "title": "As famine looms, the people of the world's youngest nation are losing hope",
+          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "date": "Tue, 22 Dec 2026 09:43:21 -0500"
+        },
+        {
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "date": "Tue, 22 Dec 2026 08:19:50 -0500"
+        },
+        {
+          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+          "date": "Tue, 22 Dec 2026 08:13:23 -0500"
+        },
+        {
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+          "date": "Tue, 22 Dec 2026 08:10:33 -0500"
+        },
+        {
+          "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+          "date": "Tue, 22 Dec 2026 07:16:06 -0500"
         },
         {
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -116,40 +141,25 @@
           "title": "3 people survive U.S. strike on boat in Eastern Pacific",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
           "date": "Mon, 21 Dec 2026 04:51:22 -0500"
-        },
-        {
-          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-          "date": "Sun, 20 Dec 2026 17:28:46 -0500"
-        },
-        {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "date": "Sun, 20 Dec 2026 09:12:40 -0500"
-        },
-        {
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "date": "Sun, 20 Dec 2026 08:41:34 -0500"
-        },
-        {
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "date": "Sun, 20 Dec 2026 01:27:11 -0500"
-        },
-        {
-          "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-          "date": "Sat, 19 Dec 2026 17:27:10 -0500"
         }
       ],
-      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
+      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+          "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "date": "Wed, 23 Dec 2026 06:00:25 GMT"
+        },
+        {
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "date": "Wed, 23 Dec 2026 00:55:17 GMT"
+        },
         {
           "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
           "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
@@ -166,32 +176,22 @@
           "date": "Mon, 21 Dec 2026 09:28:17 GMT"
         },
         {
-          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-          "date": "Sun, 20 Dec 2026 06:00:59 GMT"
+          "title": "Chile charges Anglo American executives over copper mine river spill",
+          "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+          "date": "Wed, 23 Dec 2026 00:44:34 GMT"
         },
         {
-          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-          "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-          "date": "Fri, 18 Dec 2026 20:06:26 GMT"
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "date": "Tue, 22 Dec 2026 15:57:53 GMT"
         },
         {
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-          "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "date": "Mon, 21 Dec 2026 16:32:03 GMT"
-        },
-        {
-          "title": "Escalating US threats against Cuba raise fears of surprise attack",
-          "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "date": "Mon, 21 Dec 2026 10:00:31 GMT"
-        },
-        {
-          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-          "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "date": "Sun, 20 Dec 2026 23:07:02 GMT"
+          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "date": "Tue, 22 Dec 2026 15:00:06 GMT"
         }
       ],
-      "fetched_at": "2026-12-22T06:53:32.287599+00:00"
+      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
     }
   ]
 }
