@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-23T06:21:12.127895+00:00",
+  "updated": "2026-12-24T06:30:09.218394+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Ukraine-Russia Christmas ceasefire begins",
+          "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
+          "date": "Thu, 24 Dec 2026 05:43:00 +0000"
+        },
+        {
+          "title": "Hezbollah attempts to shut down Lebanon's capital",
+          "link": "http://www.bbc.co.uk/programmes/p0pvtzzg",
+          "date": "Wed, 23 Dec 2026 15:03:00 +0000"
+        },
         {
           "title": "Clint Eastwood dies aged 96",
           "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
@@ -35,19 +45,9 @@
           "title": "The Global Story: Why the US is betting on a controversial cancer test",
           "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
           "date": "Sun, 20 Dec 2026 20:00:00 +0000"
-        },
-        {
-          "title": "Violent anti-government protests in Israel",
-          "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
-          "date": "Sun, 20 Dec 2026 04:30:00 +0000"
-        },
-        {
-          "title": "The Happy Pod: The gingerbread man that ran away",
-          "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
-          "date": "Sat, 19 Dec 2026 12:00:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
+      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,28 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
+      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "date": "Wed, 23 Dec 2026 07:14:37 -0500"
+        },
+        {
+          "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+          "date": "Wed, 23 Dec 2026 04:41:29 -0500"
+        },
+        {
+          "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+          "date": "Wed, 23 Dec 2026 04:40:59 -0500"
+        },
         {
           "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
           "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
@@ -126,30 +141,20 @@
           "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
           "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
           "date": "Tue, 22 Dec 2026 08:10:33 -0500"
-        },
-        {
-          "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-          "date": "Tue, 22 Dec 2026 07:16:06 -0500"
-        },
-        {
-          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-          "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-          "date": "Mon, 21 Dec 2026 07:00:25 -0500"
-        },
-        {
-          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-          "date": "Mon, 21 Dec 2026 04:51:22 -0500"
         }
       ],
-      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
+      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "date": "Wed, 23 Dec 2026 20:55:41 GMT"
+        },
         {
           "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
           "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
@@ -171,27 +176,22 @@
           "date": "Mon, 21 Dec 2026 16:37:32 GMT"
         },
         {
-          "title": "Storm Diane batters Spain with 20-metre waves",
-          "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-          "date": "Mon, 21 Dec 2026 09:28:17 GMT"
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "date": "Wed, 23 Dec 2026 22:46:32 GMT"
         },
         {
-          "title": "Chile charges Anglo American executives over copper mine river spill",
+          "title": "Six people arrested in Panama over deaths of two American women",
+          "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+          "date": "Wed, 23 Dec 2026 18:40:47 GMT"
+        },
+        {
+          "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
           "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-          "date": "Wed, 23 Dec 2026 00:44:34 GMT"
-        },
-        {
-          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-          "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-          "date": "Tue, 22 Dec 2026 15:57:53 GMT"
-        },
-        {
-          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-          "date": "Tue, 22 Dec 2026 15:00:06 GMT"
+          "date": "Wed, 23 Dec 2026 15:37:13 GMT"
         }
       ],
-      "fetched_at": "2026-12-23T06:21:12.127895+00:00"
+      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
     }
   ]
 }
