@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-24T06:30:09.218394+00:00",
+  "updated": "2026-12-25T06:38:41.451537+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Netherlands bans Meta smart glasses",
+          "link": "http://www.bbc.co.uk/programmes/p0pw246q",
+          "date": "Fri, 25 Dec 2026 05:42:00 +0000"
+        },
+        {
+          "title": "Ukraine and Russia accuse each other of ceasefire violations",
+          "link": "http://www.bbc.co.uk/programmes/p0pw06ky",
+          "date": "Thu, 24 Dec 2026 15:40:00 +0000"
+        },
         {
           "title": "Ukraine-Russia Christmas ceasefire begins",
           "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
@@ -35,19 +45,9 @@
           "title": "European team join investigation of Serbia weapons blast",
           "link": "http://www.bbc.co.uk/programmes/p0pvgb5v",
           "date": "Mon, 21 Dec 2026 16:51:00 +0000"
-        },
-        {
-          "title": "Lebanon's PM pleads for unity after Hezbollah rally",
-          "link": "http://www.bbc.co.uk/programmes/p0pvbfqg",
-          "date": "Mon, 21 Dec 2026 05:22:00 +0000"
-        },
-        {
-          "title": "The Global Story: Why the US is betting on a controversial cancer test",
-          "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
-          "date": "Sun, 20 Dec 2026 20:00:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
+      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
+      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-          "date": "Wed, 23 Dec 2026 07:14:37 -0500"
+          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+          "date": "Thu, 24 Dec 2026 16:27:24 -0500"
         },
         {
-          "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-          "date": "Wed, 23 Dec 2026 04:41:29 -0500"
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "date": "Thu, 24 Dec 2026 09:40:34 -0500"
         },
         {
-          "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-          "date": "Wed, 23 Dec 2026 04:40:59 -0500"
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "date": "Thu, 24 Dec 2026 06:30:18 -0500"
         },
         {
-          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-          "date": "Wed, 23 Dec 2026 01:11:14 -0500"
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "date": "Thu, 24 Dec 2026 06:13:06 -0500"
         },
         {
-          "title": "As famine looms, the people of the world's youngest nation are losing hope",
-          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-          "date": "Tue, 22 Dec 2026 09:43:21 -0500"
+          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+          "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+          "date": "Thu, 24 Dec 2026 05:00:00 -0500"
         },
         {
-          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-          "date": "Tue, 22 Dec 2026 08:19:50 -0500"
+          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+          "date": "Thu, 24 Dec 2026 04:46:32 -0500"
         },
         {
-          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-          "date": "Tue, 22 Dec 2026 08:13:23 -0500"
+          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+          "date": "Thu, 24 Dec 2026 04:46:00 -0500"
         },
         {
-          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-          "date": "Tue, 22 Dec 2026 08:10:33 -0500"
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "date": "Thu, 24 Dec 2026 01:33:05 -0500"
         }
       ],
-      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
+      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,6 +176,11 @@
           "date": "Mon, 21 Dec 2026 16:37:32 GMT"
         },
         {
+          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+          "date": "Thu, 24 Dec 2026 15:23:55 GMT"
+        },
+        {
           "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
           "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
           "date": "Wed, 23 Dec 2026 22:46:32 GMT"
@@ -184,14 +189,9 @@
           "title": "Six people arrested in Panama over deaths of two American women",
           "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
           "date": "Wed, 23 Dec 2026 18:40:47 GMT"
-        },
-        {
-          "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-          "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-          "date": "Wed, 23 Dec 2026 15:37:13 GMT"
         }
       ],
-      "fetched_at": "2026-12-24T06:30:09.218394+00:00"
+      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
     }
   ]
 }
