@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-25T06:38:41.451537+00:00",
+  "updated": "2026-12-26T06:22:00.172633+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Explosions in Kyiv as ceasefire ends",
+          "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
+          "date": "Sat, 26 Dec 2026 04:27:00 +0000"
+        },
+        {
+          "title": "The Happy Pod: The best stories of 2026",
+          "link": "http://www.bbc.co.uk/programmes/p0pvm25h",
+          "date": "Fri, 25 Dec 2026 18:00:00 +0000"
+        },
         {
           "title": "Netherlands bans Meta smart glasses",
           "link": "http://www.bbc.co.uk/programmes/p0pw246q",
@@ -35,19 +45,9 @@
           "title": "US Congress passes export controls on AI chips",
           "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
           "date": "Tue, 22 Dec 2026 17:29:00 +0000"
-        },
-        {
-          "title": "Interim head chosen to lead United Nations",
-          "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
-          "date": "Tue, 22 Dec 2026 05:40:00 +0000"
-        },
-        {
-          "title": "European team join investigation of Serbia weapons blast",
-          "link": "http://www.bbc.co.uk/programmes/p0pvgb5v",
-          "date": "Mon, 21 Dec 2026 16:51:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
+      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
+      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
     },
     {
       "id": "npr-world",
@@ -103,12 +103,27 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "date": "Fri, 25 Dec 2026 07:21:37 -0500"
+        },
+        {
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "date": "Fri, 25 Dec 2026 05:56:42 -0500"
+        },
+        {
+          "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+          "date": "Fri, 25 Dec 2026 04:47:23 -0500"
+        },
+        {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
           "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
           "date": "Thu, 24 Dec 2026 16:27:24 -0500"
         },
         {
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
           "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "date": "Thu, 24 Dec 2026 09:40:34 -0500"
         },
@@ -126,24 +141,9 @@
           "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
           "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
           "date": "Thu, 24 Dec 2026 05:00:00 -0500"
-        },
-        {
-          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-          "date": "Thu, 24 Dec 2026 04:46:32 -0500"
-        },
-        {
-          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-          "date": "Thu, 24 Dec 2026 04:46:00 -0500"
-        },
-        {
-          "title": "U.S. and China agree to extend their trade truce for 6 months",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "date": "Thu, 24 Dec 2026 01:33:05 -0500"
         }
       ],
-      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
+      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,6 +176,11 @@
           "date": "Mon, 21 Dec 2026 16:37:32 GMT"
         },
         {
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "date": "Sat, 26 Dec 2026 05:27:33 GMT"
+        },
+        {
           "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
           "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
           "date": "Thu, 24 Dec 2026 15:23:55 GMT"
@@ -184,14 +189,9 @@
           "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
           "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
           "date": "Wed, 23 Dec 2026 22:46:32 GMT"
-        },
-        {
-          "title": "Six people arrested in Panama over deaths of two American women",
-          "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-          "date": "Wed, 23 Dec 2026 18:40:47 GMT"
         }
       ],
-      "fetched_at": "2026-12-25T06:38:41.451537+00:00"
+      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
     }
   ]
 }
