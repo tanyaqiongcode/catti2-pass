@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:22:00.172633+00:00",
+  "updated": "2026-12-27T06:11:52.685570+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,13 +95,43 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
+      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "date": "Sat, 26 Dec 2026 23:25:20 -0500"
+        },
+        {
+          "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+          "date": "Sat, 26 Dec 2026 17:21:34 -0500"
+        },
+        {
+          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+          "date": "Sat, 26 Dec 2026 12:13:16 -0500"
+        },
+        {
+          "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+          "date": "Sat, 26 Dec 2026 07:38:11 -0500"
+        },
+        {
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "date": "Sat, 26 Dec 2026 06:32:03 -0500"
+        },
+        {
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "date": "Sat, 26 Dec 2026 04:09:57 -0500"
+        },
         {
           "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
           "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -111,45 +141,25 @@
           "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
           "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "date": "Fri, 25 Dec 2026 05:56:42 -0500"
-        },
-        {
-          "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-          "date": "Fri, 25 Dec 2026 04:47:23 -0500"
-        },
-        {
-          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-          "date": "Thu, 24 Dec 2026 16:27:24 -0500"
-        },
-        {
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "date": "Thu, 24 Dec 2026 09:40:34 -0500"
-        },
-        {
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-          "date": "Thu, 24 Dec 2026 06:30:18 -0500"
-        },
-        {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "date": "Thu, 24 Dec 2026 06:13:06 -0500"
-        },
-        {
-          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-          "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-          "date": "Thu, 24 Dec 2026 05:00:00 -0500"
         }
       ],
-      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
+      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+          "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+          "date": "Sat, 26 Dec 2026 12:00:22 GMT"
+        },
+        {
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "date": "Sat, 26 Dec 2026 07:15:27 GMT"
+        },
         {
           "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
           "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
@@ -166,32 +176,22 @@
           "date": "Wed, 23 Dec 2026 00:55:17 GMT"
         },
         {
-          "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-          "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-          "date": "Tue, 22 Dec 2026 05:00:56 GMT"
+          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+          "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+          "date": "Sat, 26 Dec 2026 11:00:21 GMT"
         },
         {
-          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-          "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-          "date": "Mon, 21 Dec 2026 16:37:32 GMT"
+          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+          "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+          "date": "Sat, 26 Dec 2026 08:00:17 GMT"
         },
         {
-          "title": "At least 14 die in retirement home fire in Brazil",
-          "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "date": "Sat, 26 Dec 2026 05:27:33 GMT"
-        },
-        {
-          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-          "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "date": "Thu, 24 Dec 2026 15:23:55 GMT"
-        },
-        {
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "date": "Wed, 23 Dec 2026 22:46:32 GMT"
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "date": "Sat, 26 Dec 2026 07:27:33 GMT"
         }
       ],
-      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
+      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
     }
   ]
 }
