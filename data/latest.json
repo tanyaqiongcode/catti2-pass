@@ -1,11 +1,26 @@
 {
-  "updated": "2026-12-27T06:11:52.685570+00:00",
+  "updated": "2026-12-28T07:07:16.599422+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Trump won't sign, or veto, China AI chip bill",
+          "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
+          "date": "Mon, 28 Dec 2026 05:27:00 +0000"
+        },
+        {
+          "title": "The Global Story: The politics of time",
+          "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
+          "date": "Sun, 27 Dec 2026 20:00:00 +0000"
+        },
+        {
+          "title": "Cuban president vows not to surrender to US aggression",
+          "link": "http://www.bbc.co.uk/programmes/p0pw8f8y",
+          "date": "Sun, 27 Dec 2026 04:56:00 +0000"
+        },
         {
           "title": "Explosions in Kyiv as ceasefire ends",
           "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
@@ -30,24 +45,9 @@
           "title": "Ukraine-Russia Christmas ceasefire begins",
           "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
           "date": "Thu, 24 Dec 2026 05:43:00 +0000"
-        },
-        {
-          "title": "Hezbollah attempts to shut down Lebanon's capital",
-          "link": "http://www.bbc.co.uk/programmes/p0pvtzzg",
-          "date": "Wed, 23 Dec 2026 15:03:00 +0000"
-        },
-        {
-          "title": "Clint Eastwood dies aged 96",
-          "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
-          "date": "Wed, 23 Dec 2026 06:07:00 +0000"
-        },
-        {
-          "title": "US Congress passes export controls on AI chips",
-          "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
-          "date": "Tue, 22 Dec 2026 17:29:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-26T06:22:00.172633+00:00"
+      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
+      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "date": "Mon, 28 Dec 2026 01:31:56 -0500"
+        },
+        {
+          "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+          "date": "Sun, 27 Dec 2026 17:01:16 -0500"
+        },
+        {
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "date": "Sun, 27 Dec 2026 16:12:10 -0500"
+        },
+        {
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "date": "Sun, 27 Dec 2026 14:07:38 -0500"
+        },
+        {
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "date": "Sun, 27 Dec 2026 09:56:47 -0500"
+        },
+        {
+          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+          "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+          "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "date": "Sun, 27 Dec 2026 02:31:29 -0500"
+        },
+        {
           "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
           "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
           "date": "Sat, 26 Dec 2026 23:25:20 -0500"
-        },
-        {
-          "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-          "date": "Sat, 26 Dec 2026 17:21:34 -0500"
-        },
-        {
-          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "date": "Sat, 26 Dec 2026 12:13:16 -0500"
-        },
-        {
-          "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-          "date": "Sat, 26 Dec 2026 07:38:11 -0500"
-        },
-        {
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "date": "Sat, 26 Dec 2026 06:32:03 -0500"
-        },
-        {
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-          "date": "Sat, 26 Dec 2026 04:09:57 -0500"
-        },
-        {
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "date": "Fri, 25 Dec 2026 07:21:37 -0500"
-        },
-        {
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "date": "Fri, 25 Dec 2026 05:56:42 -0500"
         }
       ],
-      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
+      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
     },
     {
       "id": "guardian-world",
@@ -151,9 +151,19 @@
       "url": "https://www.theguardian.com/world/rss",
       "items": [
         {
+          "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+          "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+          "date": "Mon, 28 Dec 2026 05:00:10 GMT"
+        },
+        {
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "date": "Sun, 27 Dec 2026 16:48:23 GMT"
+        },
+        {
           "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
           "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-          "date": "Sat, 26 Dec 2026 12:00:22 GMT"
+          "date": "Sun, 27 Dec 2026 11:27:19 GMT"
         },
         {
           "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -166,14 +176,9 @@
           "date": "Wed, 23 Dec 2026 20:55:41 GMT"
         },
         {
-          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-          "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-          "date": "Wed, 23 Dec 2026 06:00:25 GMT"
-        },
-        {
-          "title": "US homeland security orders Somali refugees to leave country or be deported",
-          "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-          "date": "Wed, 23 Dec 2026 00:55:17 GMT"
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+          "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "date": "Sun, 27 Dec 2026 21:47:29 GMT"
         },
         {
           "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -184,14 +189,9 @@
           "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
           "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
           "date": "Sat, 26 Dec 2026 08:00:17 GMT"
-        },
-        {
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "date": "Sat, 26 Dec 2026 07:27:33 GMT"
         }
       ],
-      "fetched_at": "2026-12-27T06:11:52.685570+00:00"
+      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
     }
   ]
 }
