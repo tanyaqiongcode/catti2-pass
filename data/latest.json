@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:07:16.599422+00:00",
+  "updated": "2026-12-29T07:30:02.591648+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
+      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
     },
     {
       "id": "npr-world",
@@ -103,53 +103,58 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-          "date": "Mon, 28 Dec 2026 01:31:56 -0500"
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+          "date": "Tue, 29 Dec 2026 01:57:28 -0500"
         },
         {
-          "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-          "date": "Sun, 27 Dec 2026 17:01:16 -0500"
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+          "date": "Tue, 29 Dec 2026 01:29:50 -0500"
         },
         {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-          "date": "Sun, 27 Dec 2026 16:12:10 -0500"
+          "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+          "date": "Mon, 28 Dec 2026 19:44:56 -0500"
         },
         {
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-          "date": "Sun, 27 Dec 2026 14:07:38 -0500"
+          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "date": "Mon, 28 Dec 2026 18:12:47 -0500"
         },
         {
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-          "date": "Sun, 27 Dec 2026 09:56:47 -0500"
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+          "date": "Mon, 28 Dec 2026 16:59:07 -0500"
         },
         {
-          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-          "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-          "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+          "date": "Mon, 28 Dec 2026 14:34:09 -0500"
         },
         {
-          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "date": "Sun, 27 Dec 2026 02:31:29 -0500"
+          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "date": "Mon, 28 Dec 2026 11:42:44 -0500"
         },
         {
-          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-          "date": "Sat, 26 Dec 2026 23:25:20 -0500"
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "date": "Mon, 28 Dec 2026 10:00:24 -0500"
         }
       ],
-      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
+      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+          "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+          "date": "Mon, 28 Dec 2026 13:00:20 GMT"
+        },
         {
           "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
           "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
@@ -171,27 +176,22 @@
           "date": "Sat, 26 Dec 2026 07:15:27 GMT"
         },
         {
-          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-          "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "date": "Wed, 23 Dec 2026 20:55:41 GMT"
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+          "date": "Tue, 29 Dec 2026 06:40:41 GMT"
         },
         {
-          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-          "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-          "date": "Sun, 27 Dec 2026 21:47:29 GMT"
+          "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+          "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+          "date": "Tue, 29 Dec 2026 05:34:15 GMT"
         },
         {
-          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-          "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-          "date": "Sat, 26 Dec 2026 11:00:21 GMT"
-        },
-        {
-          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-          "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-          "date": "Sat, 26 Dec 2026 08:00:17 GMT"
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "date": "Tue, 29 Dec 2026 00:42:34 GMT"
         }
       ],
-      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
+      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
     }
   ]
 }
