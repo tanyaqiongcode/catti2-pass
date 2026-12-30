@@ -1,11 +1,31 @@
 {
-  "updated": "2026-12-29T07:30:02.591648+00:00",
+  "updated": "2026-12-30T06:56:38.818350+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US isolated at emergency UN meeting on Cuba",
+          "link": "http://www.bbc.co.uk/programmes/p0pwlkyn",
+          "date": "Wed, 30 Dec 2026 05:15:00 +0000"
+        },
+        {
+          "title": "International pressure on US rises after Cuba attack",
+          "link": "http://www.bbc.co.uk/programmes/p0pwjz40",
+          "date": "Tue, 29 Dec 2026 15:30:00 +0000"
+        },
+        {
+          "title": "What's next after US strikes on Cuba?",
+          "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
+          "date": "Tue, 29 Dec 2026 05:53:00 +0000"
+        },
+        {
+          "title": "US attack on Cuba",
+          "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
+          "date": "Mon, 28 Dec 2026 13:26:00 +0000"
+        },
         {
           "title": "Trump won't sign, or veto, China AI chip bill",
           "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
@@ -25,29 +45,9 @@
           "title": "Explosions in Kyiv as ceasefire ends",
           "link": "http://www.bbc.co.uk/programmes/p0pw4rbc",
           "date": "Sat, 26 Dec 2026 04:27:00 +0000"
-        },
-        {
-          "title": "The Happy Pod: The best stories of 2026",
-          "link": "http://www.bbc.co.uk/programmes/p0pvm25h",
-          "date": "Fri, 25 Dec 2026 18:00:00 +0000"
-        },
-        {
-          "title": "Netherlands bans Meta smart glasses",
-          "link": "http://www.bbc.co.uk/programmes/p0pw246q",
-          "date": "Fri, 25 Dec 2026 05:42:00 +0000"
-        },
-        {
-          "title": "Ukraine and Russia accuse each other of ceasefire violations",
-          "link": "http://www.bbc.co.uk/programmes/p0pw06ky",
-          "date": "Thu, 24 Dec 2026 15:40:00 +0000"
-        },
-        {
-          "title": "Ukraine-Russia Christmas ceasefire begins",
-          "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
-          "date": "Thu, 24 Dec 2026 05:43:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-28T07:07:16.599422+00:00"
+      "fetched_at": "2026-12-30T06:56:38.818350+00:00"
     },
     {
       "id": "cnn10",
@@ -95,7 +95,7 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
+      "fetched_at": "2026-12-30T06:56:38.818350+00:00"
     },
     {
       "id": "npr-world",
@@ -103,47 +103,47 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
         {
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-          "date": "Tue, 29 Dec 2026 01:57:28 -0500"
+          "title": "UN Condemns U.S. Strikes while Miami cheers",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+          "date": "Tue, 29 Dec 2026 17:11:00 -0500"
         },
         {
-          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-          "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-          "date": "Tue, 29 Dec 2026 01:29:50 -0500"
+          "title": "Life goes on in Havana the day after",
+          "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+          "date": "Tue, 29 Dec 2026 16:41:24 -0500"
         },
         {
-          "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
-          "date": "Mon, 28 Dec 2026 19:44:56 -0500"
+          "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+          "date": "Tue, 29 Dec 2026 15:01:21 -0500"
         },
         {
-          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-          "date": "Mon, 28 Dec 2026 18:12:47 -0500"
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "date": "Tue, 29 Dec 2026 12:36:55 -0500"
         },
         {
-          "title": "Cuba vows defiance after U.S. military strikes",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-          "date": "Mon, 28 Dec 2026 16:59:07 -0500"
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "date": "Tue, 29 Dec 2026 07:28:58 -0500"
         },
         {
-          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-          "date": "Mon, 28 Dec 2026 14:34:09 -0500"
+          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "date": "Tue, 29 Dec 2026 06:20:54 -0500"
         },
         {
-          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-          "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-          "date": "Mon, 28 Dec 2026 11:42:44 -0500"
+          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+          "date": "Tue, 29 Dec 2026 05:00:00 -0500"
         },
         {
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-          "date": "Mon, 28 Dec 2026 10:00:24 -0500"
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "date": "Tue, 29 Dec 2026 05:00:00 -0500"
         }
       ],
-      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
+      "fetched_at": "2026-12-30T06:56:38.818350+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,22 +176,22 @@
           "date": "Sat, 26 Dec 2026 07:15:27 GMT"
         },
         {
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-          "date": "Tue, 29 Dec 2026 06:40:41 GMT"
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "date": "Wed, 30 Dec 2026 06:05:02 GMT"
         },
         {
-          "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-          "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-          "date": "Tue, 29 Dec 2026 05:34:15 GMT"
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "date": "Tue, 29 Dec 2026 21:03:34 GMT"
         },
         {
-          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "date": "Tue, 29 Dec 2026 00:42:34 GMT"
+          "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+          "date": "Tue, 29 Dec 2026 20:16:21 GMT"
         }
       ],
-      "fetched_at": "2026-12-29T07:30:02.591648+00:00"
+      "fetched_at": "2026-12-30T06:56:38.818350+00:00"
     }
   ]
 }
