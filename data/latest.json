@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-31T06:58:33.029695+00:00",
+  "updated": "2027-01-01T07:23:43.715791+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Putin and Zelensky thank troops as brief ceasefire holds",
+          "link": "http://www.bbc.co.uk/programmes/p0pwwpjg",
+          "date": "Fri, 01 Jan 2027 05:44:00 +0000"
+        },
+        {
+          "title": "Dozens killed in Kashmir avalanche",
+          "link": "http://www.bbc.co.uk/programmes/p0pwtl0w",
+          "date": "Thu, 31 Dec 2026 15:30:00 +0000"
+        },
         {
           "title": "Second Ukraine Russia ceasefire underway",
           "link": "http://www.bbc.co.uk/programmes/p0pwqx28",
@@ -35,19 +45,9 @@
           "title": "US attack on Cuba",
           "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
           "date": "Mon, 28 Dec 2026 13:26:00 +0000"
-        },
-        {
-          "title": "Trump won't sign, or veto, China AI chip bill",
-          "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
-          "date": "Mon, 28 Dec 2026 05:27:00 +0000"
-        },
-        {
-          "title": "The Global Story: The politics of time",
-          "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
-          "date": "Sun, 27 Dec 2026 20:00:00 +0000"
         }
       ],
-      "fetched_at": "2026-12-31T06:58:33.029695+00:00"
+      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,38 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2026-12-31T06:58:33.029695+00:00"
+      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "The year ahead: What the world can expect in 2027",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "date": "Fri, 01 Jan 2027 00:00:00 -0500"
+        },
+        {
+          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+          "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+          "date": "Thu, 31 Dec 2026 12:24:51 -0500"
+        },
+        {
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "date": "Thu, 31 Dec 2026 07:23:21 -0500"
+        },
+        {
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "date": "Thu, 31 Dec 2026 06:13:35 -0500"
+        },
+        {
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "date": "Thu, 31 Dec 2026 04:56:52 -0500"
+        },
         {
           "title": "Greetings from Iraq's central marshes, where water is returning after drought",
           "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
@@ -116,34 +141,9 @@
           "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
           "date": "Wed, 30 Dec 2026 07:19:32 -0500"
-        },
-        {
-          "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-          "date": "Wed, 30 Dec 2026 07:02:58 -0500"
-        },
-        {
-          "title": "Five moments that defined the U.S.-Cuba relationship",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-          "date": "Wed, 30 Dec 2026 05:45:00 -0500"
-        },
-        {
-          "title": "Historian shares what Cubans want for the island's future",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-          "date": "Wed, 30 Dec 2026 04:42:29 -0500"
-        },
-        {
-          "title": "UN Condemns U.S. Strikes while Miami cheers",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-          "date": "Tue, 29 Dec 2026 17:11:00 -0500"
-        },
-        {
-          "title": "Life goes on in Havana the day after",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-          "date": "Tue, 29 Dec 2026 16:41:24 -0500"
         }
       ],
-      "fetched_at": "2026-12-31T06:58:33.029695+00:00"
+      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
     },
     {
       "id": "guardian-world",
@@ -176,22 +176,22 @@
           "date": "Sun, 27 Dec 2026 16:48:23 GMT"
         },
         {
-          "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-          "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "date": "Thu, 31 Dec 2026 04:49:39 GMT"
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "date": "Fri, 01 Jan 2027 01:02:27 GMT"
         },
         {
-          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "date": "Wed, 30 Dec 2026 22:27:55 GMT"
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "date": "Thu, 31 Dec 2026 23:20:27 GMT"
         },
         {
-          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-          "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-          "date": "Wed, 30 Dec 2026 19:58:33 GMT"
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "date": "Thu, 31 Dec 2026 20:27:00 GMT"
         }
       ],
-      "fetched_at": "2026-12-31T06:58:33.029695+00:00"
+      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
     }
   ]
 }
