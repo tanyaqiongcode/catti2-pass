@@ -1,11 +1,21 @@
 {
-  "updated": "2027-01-01T07:23:43.715791+00:00",
+  "updated": "2027-01-02T06:53:11.995781+00:00",
   "feeds": [
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US and Israel launch new strikes on Iran",
+          "link": "http://www.bbc.co.uk/programmes/p0px0bf2",
+          "date": "Sat, 02 Jan 2027 05:00:00 +0000"
+        },
+        {
+          "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+          "link": "http://www.bbc.co.uk/programmes/p0pwysxp",
+          "date": "Fri, 01 Jan 2027 15:14:00 +0000"
+        },
         {
           "title": "Putin and Zelensky thank troops as brief ceasefire holds",
           "link": "http://www.bbc.co.uk/programmes/p0pwwpjg",
@@ -35,19 +45,9 @@
           "title": "International pressure on US rises after Cuba attack",
           "link": "http://www.bbc.co.uk/programmes/p0pwjz40",
           "date": "Tue, 29 Dec 2026 15:30:00 +0000"
-        },
-        {
-          "title": "What's next after US strikes on Cuba?",
-          "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
-          "date": "Tue, 29 Dec 2026 05:53:00 +0000"
-        },
-        {
-          "title": "US attack on Cuba",
-          "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
-          "date": "Mon, 28 Dec 2026 13:26:00 +0000"
         }
       ],
-      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
+      "fetched_at": "2027-01-02T06:53:11.995781+00:00"
     },
     {
       "id": "cnn10",
@@ -95,13 +95,43 @@
           "date": "Mon, 07 Dec 2026 12:57:00 -0000"
         }
       ],
-      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
+      "fetched_at": "2027-01-02T06:53:11.995781+00:00"
     },
     {
       "id": "npr-world",
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "items": [
+        {
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "date": "Fri, 01 Jan 2027 22:38:24 -0500"
+        },
+        {
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "date": "Fri, 01 Jan 2027 18:48:46 -0500"
+        },
+        {
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+          "date": "Fri, 01 Jan 2027 18:13:48 -0500"
+        },
+        {
+          "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+          "date": "Fri, 01 Jan 2027 17:42:49 -0500"
+        },
+        {
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "date": "Fri, 01 Jan 2027 07:23:19 -0500"
+        },
+        {
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "date": "Fri, 01 Jan 2027 06:50:49 -0500"
+        },
         {
           "title": "The year ahead: What the world can expect in 2027",
           "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
@@ -111,45 +141,20 @@
           "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
           "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
           "date": "Thu, 31 Dec 2026 12:24:51 -0500"
-        },
-        {
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "date": "Thu, 31 Dec 2026 07:23:21 -0500"
-        },
-        {
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "date": "Thu, 31 Dec 2026 06:13:35 -0500"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "date": "Thu, 31 Dec 2026 04:56:52 -0500"
-        },
-        {
-          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-          "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-          "date": "Wed, 30 Dec 2026 12:31:40 -0500"
-        },
-        {
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "date": "Wed, 30 Dec 2026 07:46:19 -0500"
-        },
-        {
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "date": "Wed, 30 Dec 2026 07:19:32 -0500"
         }
       ],
-      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
+      "fetched_at": "2027-01-02T06:53:11.995781+00:00"
     },
     {
       "id": "guardian-world",
       "name": "The Guardian · World",
       "url": "https://www.theguardian.com/world/rss",
       "items": [
+        {
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "date": "Fri, 01 Jan 2027 15:49:49 GMT"
+        },
         {
           "title": "After 30 years, is the ANC’s domination of South African politics fading?",
           "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
@@ -171,27 +176,22 @@
           "date": "Mon, 28 Dec 2026 05:00:10 GMT"
         },
         {
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "date": "Sun, 27 Dec 2026 16:48:23 GMT"
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "date": "Sat, 02 Jan 2027 02:24:40 GMT"
         },
         {
-          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-          "date": "Fri, 01 Jan 2027 01:02:27 GMT"
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+          "date": "Fri, 01 Jan 2027 14:59:01 GMT"
         },
         {
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "date": "Thu, 31 Dec 2026 23:20:27 GMT"
-        },
-        {
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "date": "Thu, 31 Dec 2026 20:27:00 GMT"
+          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+          "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "date": "Fri, 01 Jan 2027 13:24:26 GMT"
         }
       ],
-      "fetched_at": "2027-01-01T07:23:43.715791+00:00"
+      "fetched_at": "2027-01-02T06:53:11.995781+00:00"
     }
   ]
 }
